@@ -383,6 +383,42 @@ These checks help identify data inconsistencies before final analytical reportin
 
 ---
 
+## 16. Member 4 – Patient Journey, Analytics & Dashboard (Missions E, F, G & H)
+
+Member 4 extends the repository with a modular analytics layer, 8 MySQL 8.0+ SQL analytics scripts (18 business queries), 6 exported analytical CSV reports, an 8-page interactive Streamlit + Plotly dashboard, automated pytest coverage, real dashboard screenshots, and complete KPI-to-SQL traceability documentation.
+
+### Key Deliverables
+
+| Category | Path |
+| :--- | :--- |
+| Analytics Modules | `src/analytics/` (`database.py`, `patient_journey.py`, `operational_metrics.py`, `laboratory_analytics.py`, `pharmacy_reconciliation.py`, `billing_reconciliation.py`, `data_quality.py`, `department_analytics.py`, `kpi_calculations.py`) |
+| SQL Analytics (18 Queries) | `sql/analytics/01_patient_journey.sql` – `08_business_analytics.sql` |
+| Streamlit Dashboard (8 Pages) | `dashboard/app.py`, `dashboard/components/`, `dashboard/pages/1..7_*.py` |
+| Exported CSV Reports | `reports/patient_journey_report.csv`, `pharmacy_reconciliation_report.csv`, `billing_reconciliation_report.csv`, `data_quality_scorecard.csv`, `department_metrics.csv`, `department_scorecard.csv` |
+| Automated Tests | `tests/test_patient_journey.py`, `test_operational_metrics.py`, `test_reconciliation.py`, `test_data_quality.py`, `test_kpis.py` |
+| Documentation | `docs/member4_architecture.md`, `member4_sql_queries.md`, `member4_kpi_definitions.md`, `member4_reconciliation.md`, `member4_dashboard_guide.md`, `member4_handover.md` |
+| Screenshots | `screenshots/01_executive_overview.png` – `08_department_performance.png` |
+
+### Execution Commands (Member 4)
+
+```bash
+# Install dependencies (includes plotly and streamlit)
+pip install -r requirements.txt
+
+# Generate all Member 4 CSV reports (uses live MySQL when .env is configured; falls back cleanly to data/clean/)
+python -m src.analytics.patient_journey
+
+# Launch interactive 8-page Streamlit dashboard
+streamlit run dashboard/app.py
+
+# Run full automated test suite (use python -m pytest on Windows)
+python -m pytest tests/ -v
+```
+
+> **Note on Database Mode:** Copy `.env.example` to `.env` with `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, and `DB_NAME=healthcare_dwh` for live MySQL connectivity. Without `.env`, the analytics layer and dashboard transparently load the repository's actual `data/clean/*.csv`, `data/raw/*.csv`, `data/quarantine/*.csv`, and `reports/etl/` summaries.
+
+---
+
 **Healthcare Data Engineering Project**
 
 Developed collaboratively as part of a team-based data engineering initiative.
