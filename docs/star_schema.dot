@@ -1,0 +1,20 @@
+digraph G {
+graph [rankdir=LR,bgcolor="white",pad="0.25",nodesep="0.35",ranksep="0.65"];
+node [shape=box,style="rounded,filled",fillcolor="#EAF2FC",color="#4A6A8A",fontname="Arial",fontsize=12,margin="0.15,0.12"];
+edge [color="#607D9B",fontname="Arial",fontsize=10];
+patient [label="dim_patient\nPK patient_key\nUK patient_id"];
+dept [label="dim_department\nPK department_key\nUK department_id"];
+doctor [label="dim_doctor\nPK doctor_key\nUK doctor_id"];
+date [label="dim_date\nPK date_key\nUK full_date"];
+visit [label="fact_visit\nPK visit_key\nUK visit_id\nFK patient, department,\ndoctor, date",fillcolor="#FFF1D6"];
+bill [label="fact_billing\nPK billing_key\nUK bill_id\nFK patient, department, date\nnet amount",fillcolor="#FFF1D6"];
+payment [label="fact_payment\nPK payment_key\nUK payment_id\nFK patient, date\npayment amount",fillcolor="#FFF1D6"];
+lab [label="fact_lab\nPK lab_key\nUK lab_order_id\nFK patient, date",fillcolor="#FFF1D6"];
+pharm [label="fact_pharmacy\nPK pharmacy_key\nUK dispensing_id\nFK patient, date",fillcolor="#FFF1D6"];
+{rank=same; patient;dept;doctor;date;}
+{rank=same; visit;bill;payment;lab;pharm;}
+patient -> {visit bill payment lab pharm};
+dept -> {visit bill};
+doctor -> visit;
+date -> {visit bill payment lab pharm};
+}
