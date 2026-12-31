@@ -1,0 +1,11 @@
+batch_id,run_id,dataset_name,staging_table,load_type,run_status,source_file,source_record_count,valid_count,inserted_count,updated_count,unchanged_count,rejected_count,failed_count,target_total_count,watermark_start,watermark_end,late_arriving_count,same_timestamp_count,duration_seconds,error_message
+BATCH-20261231-070903-459f16,RUN-20261231-070903-01-DEPARTME-df0795,department_master,stg_department,FULL,SUCCESS,department_master.csv,10,10,10,0,0,0,0,10,,2022-07-01,0,0,0.174,
+BATCH-20261231-070903-459f16,RUN-20261231-070904-02-PATIENTM-15e27a,patient_master,stg_patient,FULL,SUCCESS,patient_master.csv,198,198,198,0,0,0,0,198,,2025-12-12,0,0,0.33,
+BATCH-20261231-070903-459f16,RUN-20261231-070904-03-APPOINTM-a3c894,appointments,stg_appointment,FULL,SUCCESS,appointments.csv,320,320,320,0,0,0,0,320,,2025-12-13 17:00:00,0,0,0.291,
+BATCH-20261231-070903-459f16,RUN-20261231-070904-04-VISITS-87d016,visits,stg_visit,FULL,SUCCESS,visits.csv,260,260,260,0,0,0,0,260,,2025-12-13 17:20:00,0,0,0.311,
+BATCH-20261231-070903-459f16,RUN-20261231-070905-05-LABORDER-d8ef9b,lab_orders,stg_lab_order,FULL,SUCCESS,lab_orders.csv,220,220,220,0,0,0,0,220,,2025-12-10 12:55:00,0,0,0.172,
+BATCH-20261231-070903-459f16,RUN-20261231-070905-06-PRESCRIP-06d73c,prescriptions,stg_prescription,FULL,SUCCESS,prescriptions.csv,230,230,230,0,0,0,0,230,,2025-12-13,0,0,0.288,
+BATCH-20261231-070903-459f16,RUN-20261231-070905-07-PHARMACY-e73c04,pharmacy_dispensing,stg_pharmacy_dispensing,FULL,SUCCESS,pharmacy_dispensing.csv,197,197,197,0,0,0,0,197,,2025-12-14 14:38:00,0,0,0.224,
+BATCH-20261231-070903-459f16,RUN-20261231-070905-08-BILLS-be7240,bills,stg_bill,FULL,SUCCESS,bills.csv,240,240,240,0,0,0,0,240,,2025-12-15,0,0,0.277,
+BATCH-20261231-070903-459f16,RUN-20261231-070906-09-PAYMENTS-4b63f2,payments,stg_payment,FULL,SUCCESS,payments.csv,178,178,178,0,0,0,0,178,,2025-12-18 02:20:00,0,0,0.213,
+BATCH-20261231-070903-459f16,RUN-20261231-070906-10-ADMISSIO-74a541,admissions_discharge,stg_admission,FULL,SUCCESS,admissions_discharge.csv,85,85,85,0,0,0,0,85,,2025-12-10 16:42:00,0,0,0.145,

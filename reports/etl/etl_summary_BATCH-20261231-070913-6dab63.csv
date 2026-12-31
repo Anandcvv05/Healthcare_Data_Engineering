@@ -1,0 +1,3 @@
+batch_id,run_id,dataset_name,staging_table,load_type,run_status,source_file,source_record_count,valid_count,inserted_count,updated_count,unchanged_count,rejected_count,failed_count,target_total_count,watermark_start,watermark_end,late_arriving_count,same_timestamp_count,duration_seconds,error_message
+BATCH-20261231-070913-6dab63,RUN-20261231-070914-01-APPOINTM-2ae1f3,appointments,stg_appointment,INCREMENTAL,SUCCESS,appointments.csv,320,320,0,0,320,0,0,320,2025-12-13 17:00:00,2025-12-13 17:00:00,0,0,0.144,
+BATCH-20261231-070913-6dab63,RUN-20261231-070914-02-VISITS-03e6e1,visits,stg_visit,INCREMENTAL,SUCCESS,visits.csv,260,260,0,0,260,0,0,260,2025-12-13 17:20:00,2025-12-13 17:20:00,0,0,0.125,
