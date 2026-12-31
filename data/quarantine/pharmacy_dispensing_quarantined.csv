@@ -1,0 +1,4 @@
+dispense_id,prescription_id,patient_id,medication_name,dispensed_datetime,quantity_dispensed,unit_price,total_cost,pharmacist_id,status,rejection_reason,source_row_number
+DSP-00002,RX-00004,PAT-0066,Atorvastatin 10mg,2024-03-02 19:59:00,20,83.85,1677.0,PHM-20,Dispensed,DUPLICATE_DISPENSE_ID,199
+DSP-99901,RX-88888,PAT-0045,Amlodipine 5mg,2025-05-06 12:00:00,10,12.5,125.0,PHM-11,Dispensed,INVALID_FK_PRESCRIPTION_ID:RX-88888,200
+DSP-99902,RX-00002,PAT-0074,Ibuprofen 400mg,2025-05-06 13:00:00,-5,8.0,-40.0,PHM-12,Dispensed,NEGATIVE_QUANTITY_DISPENSED; NEGATIVE_TOTAL_COST,201

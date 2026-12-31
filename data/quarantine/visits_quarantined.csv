@@ -1,0 +1,6 @@
+visit_id,appointment_id,patient_id,department_id,doctor_id,visit_datetime,visit_type,diagnosis,icd10_code,consultation_minutes,chief_complaint,rejection_reason,source_row_number
+VIS-00003,APT-00003,PAT-0179,DEPT-010,DOC-112,2024-11-19 08:44:00,Emergency,Coronary Artery Disease,I25,42,Symptoms related to coronary artery disease,DUPLICATE_VISIT_ID,262
+VIS-00016,APT-00016,PAT-0162,DEPT-009,DOC-115,2025-06-20 13:58:00,Teleconsult,Asthma,J45,25,Symptoms related to asthma,DUPLICATE_VISIT_ID,263
+VIS-99901,APT-77777,PAT-0124,DEPT-001,DOC-101,2025-05-01 09:30:00,Outpatient,Hypertension,I10,30,Headache,INVALID_FK_APPOINTMENT_ID:APT-77777,264
+VIS-99902,APT-00002,PAT-7777,DEPT-002,DOC-104,2025-05-02 10:15:00,Emergency,Asthma,J45,-10,Wheezing,INVALID_CONSULTATION_MINUTES; INVALID_FK_PATIENT_ID:PAT-7777,265
+BAD-VIS,APT-00003,PAT-0179,DEPT-003,DOC-109,2025-99-01 10:00:00,INVALID_TYPE,Unknown,Z00,20,Test,INVALID_VISIT_ID_FORMAT; INVALID_TIMESTAMP_FORMAT:visit_datetime; INVALID_VISIT_TYPE:INVALID_TYPE,266

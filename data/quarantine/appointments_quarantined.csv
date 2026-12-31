@@ -1,0 +1,8 @@
+appointment_id,patient_id,department_id,doctor_id,appointment_datetime,appointment_type,status,reason_for_visit,rejection_reason,source_row_number
+APT-00001,PAT-0124,DEPT-006,DOC-130,2025-09-27 15:30:00,Emergency,Completed,Fracture of Radius,DUPLICATE_APPOINTMENT_ID,322
+APT-00006,PAT-0143,DEPT-009,DOC-114,2025-01-25 10:15:00,Follow-Up,Completed,Asthma,DUPLICATE_APPOINTMENT_ID,323
+APT-00013,PAT-0102,DEPT-002,DOC-125,2024-04-07 15:00:00,Emergency,Scheduled,Type 2 Diabetes,DUPLICATE_APPOINTMENT_ID,324
+APT-99901,PAT-8888,DEPT-001,DOC-101,2025-04-10 10:00:00,Outpatient,Scheduled,Checkup,INVALID_FK_PATIENT_ID:PAT-8888,325
+APT-99902,PAT-0001,DEPT-999,DOC-102,2025-04-11 11:30:00,Outpatient,Completed,Follow-Up,INVALID_FK_DEPARTMENT_ID:DEPT-999,326
+BAD-APT,PAT-0002,DEPT-002,DOC-105,not_a_date,Emergency,MAYBE,Chest Pain,INVALID_APPOINTMENT_ID_FORMAT; INVALID_TIMESTAMP_FORMAT:appointment_datetime; INVALID_STATUS:MAYBE,327
+APT-99903,PAT-0003,DEPT-003,DOC-108,32/13/2025 10:00,Outpatient,Scheduled,Knee Pain,INVALID_TIMESTAMP_FORMAT:appointment_datetime,328

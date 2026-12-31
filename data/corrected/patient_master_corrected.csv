@@ -1,0 +1,127 @@
+patient_id,first_name,last_name,date_of_birth,gender,phone_number,email,national_id,city,state,blood_group,insurance_provider,status,registered_date,correction_notes
+PAT-0001,Varun,Reddy,1956-12-09,Other,6819600133,varun.reddy1@example.com,AAD100007919,Hyderabad,Telangana,AB+,HDFC Ergo,Active,2024-04-02,normalized_phone
+PAT-0002,Nandini,Sharma,2003-03-23,Female,7511615594,nandini.sharma2@example.com,AAD100015838,Kolkata,West Bengal,O+,Self-Pay,Active,2024-11-27,standardized_date:date_of_birth; lowercased_email
+PAT-0006,Rahul,Sharma,2001-12-09,Female,8893252880,rahul.sharma6@example.com,AAD100047514,Delhi,Delhi,O+,HDFC Ergo,Active,2025-11-05,normalized_status_case
+PAT-0008,Sneha,Mehta,1992-04-01,Male,6518347382,sneha.mehta8@example.com,AAD100063352,Bengaluru,Karnataka,AB+,HDFC Ergo,Active,2023-05-01,standardized_date:date_of_birth
+PAT-0009,Kavya,Kapoor,1981-08-28,Female,8133387262,kavya.kapoor9@example.com,AAD100071271,Mumbai,Maharashtra,,StarHealth,Active,2023-07-21,normalized_phone
+PAT-0010,Aarav,Patel,2014-04-06,Other,9026064746,aarav.patel10@example.com,AAD100079190,Kolkata,West Bengal,B+,HDFC Ergo,Active,2025-09-21,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0011,Nikhil,Menon,1958-12-11,Other,7081219136,nikhil.menon11@example.com,AAD100087109,Mumbai,Maharashtra,A-,CareHealth,Active,2023-04-13,standardized_date:date_of_birth; lowercased_email
+PAT-0012,Siddharth,Singh,1968-11-23,Female,7475107991,siddharth.singh12@example.com,AAD100095028,Pune,Maharashtra,B-,ICICI Lombard,Active,2024-05-03,trimmed_whitespace:first_name
+PAT-0014,Arjun,Verma,1955-06-25,Male,9868011280,arjun.verma14@example.com,AAD100110866,Delhi,Delhi,O-,StarHealth,Active,2024-06-20,lowercased_email
+PAT-0016,Meera,Mehta,1969-01-22,Male,6458685014,meera.mehta16@example.com,AAD100126704,Hyderabad,Telangana,O-,ICICI Lombard,Active,2025-03-27,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0022,Harsh,Sharma,2009-10-13,Other,8668893734,harsh.sharma22@example.com,AAD100174218,Ahmedabad,Gujarat,,CareHealth,Active,2023-01-13,standardized_date:registered_date
+PAT-0023,Sneha,Sharma,2013-07-19,Female,7720465375,sneha.sharma23@example.com,AAD100182137,Mumbai,Maharashtra,A-,CareHealth,Active,2023-06-21,standardized_date:date_of_birth; standardized_date:registered_date; normalized_status_case
+PAT-0025,Aarav,Kulkarni,1991-11-13,Male,7149190586,aarav.kulkarni25@example.com,AAD100197975,Kolkata,West Bengal,AB-,StarHealth,Active,2024-02-11,normalized_phone
+PAT-0029,Meera,Sharma,2000-09-05,Female,8271094777,meera.sharma29@example.com,AAD100229651,Chennai,Tamil Nadu,A-,CareHealth,Active,2023-04-04,standardized_date:date_of_birth
+PAT-0031,Suresh,Gupta,1995-04-09,Male,6206797403,suresh.gupta31@example.com,AAD100245489,Bengaluru,Karnataka,O+,Self-Pay,Active,2023-11-18,standardized_date:registered_date
+PAT-0032,Pooja,Reddy,1989-04-21,Other,6024994717,pooja.reddy32@example.com,AAD100253408,Delhi,Delhi,AB-,StarHealth,Active,2024-06-28,standardized_date:registered_date
+PAT-0035,Sneha,Nair,2014-05-15,Female,7248086131,sneha.nair35@example.com,AAD100277165,Ahmedabad,Gujarat,O+,Self-Pay,Active,2023-09-06,normalized_phone
+PAT-0036,Divya,Choudhary,1970-08-18,Male,7146584044,divya.choudhary36@example.com,AAD100285084,Delhi,Delhi,AB-,ICICI Lombard,Active,2025-02-24,standardized_date:registered_date
+PAT-0037,Aditya,Malhotra,2014-06-28,Male,7605766270,aditya.malhotra37@example.com,AAD100293003,Hyderabad,Telangana,AB-,StarHealth,Active,2024-05-04,standardized_date:date_of_birth
+PAT-0039,Ananya,Reddy,1983-03-23,Other,6455623869,ananya.reddy39@example.com,AAD100308841,Chennai,Tamil Nadu,B-,CareHealth,Active,2023-03-01,normalized_phone
+PAT-0041,Aarav,Das,1972-01-19,Female,8395339421,aarav.das41@example.com,AAD100324679,Mumbai,Maharashtra,O-,HDFC Ergo,Active,2025-10-14,lowercased_email
+PAT-0042,Shreya,Kapoor,1966-04-05,Other,7474517123,shreya.kapoor42@example.com,AAD100332598,Pune,Maharashtra,AB+,StarHealth,Active,2025-10-24,standardized_date:date_of_birth
+PAT-0043,Kavya,Singh,1992-07-27,Male,9098593174,kavya.singh43@example.com,AAD100340517,Pune,Maharashtra,AB-,StarHealth,Active,2023-08-10,standardized_date:registered_date; normalized_gender
+PAT-0044,Vikram,Das,1984-06-22,Other,6796405377,vikram.das44@example.com,AAD100348436,Kolkata,West Bengal,O-,StarHealth,Active,2023-11-13,standardized_date:date_of_birth
+PAT-0045,Ananya,Malhotra,1960-11-07,Male,7293183933,ananya.malhotra45@example.com,AAD100356355,Mumbai,Maharashtra,B+,HDFC Ergo,Active,2023-04-14,standardized_date:registered_date
+PAT-0046,Ananya,Sharma,1963-01-12,Other,8026811775,,AAD100364274,Hyderabad,Telangana,O+,CareHealth,Active,2024-10-25,normalized_phone
+PAT-0047,Divya,Das,1982-11-04,Female,6592124998,divya.das47@example.com,AAD100372193,Ahmedabad,Gujarat,AB+,StarHealth,Active,2025-06-27,normalized_phone
+PAT-0050,Lakshmi,Kapoor,2009-09-25,Female,8455022961,lakshmi.kapoor50@example.com,AAD100395950,Mumbai,Maharashtra,AB-,ICICI Lombard,Active,2024-07-01,normalized_gender; normalized_phone
+PAT-0053,Aarav,Malhotra,2013-02-28,Other,9416052975,aarav.malhotra53@example.com,AAD100419707,Pune,Maharashtra,,CareHealth,Active,2025-05-29,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0054,Ishita,Joshi,2004-03-03,Other,8523124329,ishita.joshi54@example.com,AAD100427626,Bengaluru,Karnataka,AB-,Self-Pay,Active,2025-11-10,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0055,Siddharth,Joshi,1964-08-03,Male,8905814770,siddharth.joshi55@example.com,AAD100435545,Ahmedabad,Gujarat,AB+,CareHealth,Active,2025-06-24,trimmed_whitespace:first_name; standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0056,Shreya,Verma,1983-10-21,Other,7071518203,shreya.verma56@example.com,AAD100443464,Hyderabad,Telangana,O-,ICICI Lombard,Active,2024-10-20,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0059,Riya,Das,1964-03-06,Male,8379473834,riya.das59@example.com,AAD100467221,Delhi,Delhi,AB-,CareHealth,Active,2025-06-15,standardized_date:date_of_birth; standardized_date:registered_date; normalized_phone
+PAT-0060,Karan,Bose,1981-03-27,Female,6758181412,karan.bose60@example.com,AAD100475140,Hyderabad,Telangana,B-,CareHealth,Active,2023-10-11,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0061,Pooja,Verma,1980-09-12,Other,8305152204,pooja.verma61@example.com,AAD100483059,Hyderabad,Telangana,A+,StarHealth,Active,2025-03-01,standardized_date:registered_date; normalized_status_case
+PAT-0062,Sneha,Desai,1988-07-04,Male,6369711798,sneha.desai62@example.com,AAD100490978,Chennai,Tamil Nadu,A+,Self-Pay,Active,2024-05-01,trimmed_whitespace:first_name
+PAT-0063,Neha,Patel,1988-06-03,Male,6654051531,neha.patel63@example.com,AAD100498897,Mumbai,Maharashtra,O-,HDFC Ergo,Active,2025-03-10,standardized_date:date_of_birth
+PAT-0064,Harsh,Choudhary,1995-03-26,Male,9043030548,,AAD100506816,Delhi,Delhi,B-,ICICI Lombard,Active,2023-05-10,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0067,Varun,Rao,1978-07-19,Other,8571928565,varun.rao67@example.com,AAD100530573,Mumbai,Maharashtra,AB+,Self-Pay,Active,2023-11-11,standardized_date:registered_date
+PAT-0068,Harsh,Malhotra,1968-10-10,Other,6727155188,harsh.malhotra68@example.com,AAD100538492,Ahmedabad,Gujarat,B+,ICICI Lombard,Active,2024-02-14,normalized_phone
+PAT-0069,Kabir,Nair,1970-08-01,Other,7911467866,kabir.nair69@example.com,AAD100546411,Pune,Maharashtra,AB-,Self-Pay,Active,2025-01-25,standardized_date:registered_date; lowercased_email
+PAT-0071,Rohan,Bose,1996-03-19,Other,8900109439,rohan.bose71@example.com,AAD100562249,Delhi,Delhi,O+,CareHealth,Active,2023-12-17,standardized_date:registered_date
+PAT-0074,Meera,Choudhary,1993-11-22,Male,6624565060,meera.choudhary74@example.com,AAD100586006,Ahmedabad,Gujarat,AB-,Self-Pay,Active,2024-08-08,standardized_date:registered_date
+PAT-0075,Tanvi,Desai,1962-03-04,Female,8852398680,tanvi.desai75@example.com,AAD100593925,Kolkata,West Bengal,B+,Self-Pay,Active,2025-02-03,trimmed_whitespace:first_name
+PAT-0076,Swati,Desai,1975-03-13,Other,9947055169,swati.desai76@example.com,AAD100601844,Chennai,Tamil Nadu,AB-,ICICI Lombard,Active,2024-11-19,standardized_date:date_of_birth; standardized_date:registered_date; lowercased_email
+PAT-0080,Priya,Bose,1969-11-08,Male,9120826773,priya.bose80@example.com,AAD100633520,Mumbai,Maharashtra,A-,Self-Pay,Active,2023-07-25,standardized_date:registered_date
+PAT-0083,Suresh,Singh,1976-05-19,Male,7017426841,suresh.singh83@example.com,AAD100657277,Mumbai,Maharashtra,B+,CareHealth,Active,2024-06-19,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0085,Divya,Patel,2012-09-15,Male,9790874064,divya.patel85@example.com,AAD100673115,Mumbai,Maharashtra,A-,Self-Pay,Active,2025-07-17,standardized_date:date_of_birth; standardized_date:registered_date; normalized_phone
+PAT-0086,Rohan,Choudhary,1957-05-14,Male,9567661825,rohan.choudhary86@example.com,AAD100681034,Delhi,Delhi,B-,StarHealth,Active,2023-10-05,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0087,Rahul,Menon,1982-09-13,Other,7431069033,rahul.menon87@example.com,AAD100688953,Hyderabad,Telangana,A+,HDFC Ergo,Active,2024-05-21,trimmed_whitespace:first_name
+PAT-0088,Ishita,Menon,1968-01-05,Other,8995342836,ishita.menon88@example.com,AAD100696872,Chennai,Tamil Nadu,AB+,Self-Pay,Active,2024-04-24,standardized_date:registered_date
+PAT-0089,Varun,Das,2005-09-11,Male,9287334270,varun.das89@example.com,AAD100704791,Kolkata,West Bengal,O+,HDFC Ergo,Active,2025-04-16,standardized_date:date_of_birth; normalized_phone
+PAT-0091,Aditya,Mehta,1990-06-25,Other,8445877175,aditya.mehta91@example.com,AAD100720629,Chennai,Tamil Nadu,B+,StarHealth,Active,2025-02-18,standardized_date:registered_date
+PAT-0092,Nikhil,Kapoor,1973-03-07,Other,7785477725,nikhil.kapoor92@example.com,AAD100728548,Pune,Maharashtra,A+,Self-Pay,Active,2024-04-16,standardized_date:date_of_birth; standardized_date:registered_date; normalized_status_case
+PAT-0093,Tanvi,Verma,2003-01-14,Female,7038750997,tanvi.verma93@example.com,AAD100736467,Delhi,Delhi,O+,Self-Pay,Active,2024-04-18,lowercased_email; normalized_phone
+PAT-0094,Manish,Kapoor,2006-03-04,Female,7984546156,manish.kapoor94@example.com,AAD100744386,Bengaluru,Karnataka,A-,StarHealth,Active,2025-12-09,normalized_phone
+PAT-0095,Sneha,Choudhary,1958-11-01,Female,9591803397,sneha.choudhary95@example.com,AAD100752305,Delhi,Delhi,A+,HDFC Ergo,Active,2023-06-19,standardized_date:date_of_birth
+PAT-0096,Kabir,Mishra,1964-12-27,Female,7968562185,kabir.mishra96@example.com,AAD100760224,Kolkata,West Bengal,AB+,ICICI Lombard,Inactive,2023-06-07,trimmed_whitespace:first_name; standardized_date:registered_date
+PAT-0099,Neha,Nair,1972-05-09,Female,9464715437,neha.nair99@example.com,AAD100783981,Ahmedabad,Gujarat,AB+,ICICI Lombard,Active,2023-10-26,lowercased_email; normalized_phone
+PAT-0101,Suresh,Menon,1956-12-15,Female,6672434266,suresh.menon101@example.com,AAD100799819,Hyderabad,Telangana,AB+,Self-Pay,Inactive,2025-06-16,trimmed_whitespace:first_name; standardized_date:date_of_birth
+PAT-0103,Tanvi,Mishra,1999-09-05,Other,8611254573,tanvi.mishra103@example.com,AAD100815657,Pune,Maharashtra,O-,StarHealth,Active,2023-02-20,standardized_date:registered_date
+PAT-0105,Pooja,Das,1955-12-07,Other,6918255371,pooja.das105@example.com,AAD100831495,Hyderabad,Telangana,AB+,Self-Pay,Active,2024-07-24,standardized_date:date_of_birth
+PAT-0107,Neha,Joshi,2008-08-20,Other,9236887676,neha.joshi107@example.com,AAD100847333,Mumbai,Maharashtra,B-,ICICI Lombard,Active,2025-01-05,normalized_status_case; lowercased_email
+PAT-0108,Neha,Malhotra,1991-12-25,Female,6485807836,neha.malhotra108@example.com,AAD100855252,Ahmedabad,Gujarat,A+,CareHealth,Active,2025-11-12,standardized_date:date_of_birth; standardized_date:registered_date; normalized_phone
+PAT-0109,Rohan,Malhotra,2010-02-25,Female,8962923309,rohan.malhotra109@example.com,AAD100863171,Hyderabad,Telangana,O+,ICICI Lombard,Active,2024-03-05,standardized_date:registered_date
+PAT-0111,Nikhil,Sharma,2010-12-03,Female,9363745458,nikhil.sharma111@example.com,AAD100879009,Ahmedabad,Gujarat,A+,StarHealth,Active,2025-01-03,standardized_date:registered_date
+PAT-0112,Rahul,Sharma,1962-03-15,Female,9324241541,rahul.sharma112@example.com,AAD100886928,Ahmedabad,Gujarat,B-,CareHealth,Active,2023-01-02,standardized_date:date_of_birth
+PAT-0113,Aarav,Gupta,1985-02-05,Female,6051627136,aarav.gupta113@example.com,AAD100894847,Hyderabad,Telangana,B+,CareHealth,Active,2025-11-29,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0115,Riya,Desai,2001-10-10,Male,7640376137,riya.desai115@example.com,AAD100910685,Mumbai,Maharashtra,O-,HDFC Ergo,Active,2024-09-09,standardized_date:registered_date
+PAT-0116,Pooja,Rao,1989-11-06,Other,6043006848,pooja.rao116@example.com,AAD100918604,Ahmedabad,Gujarat,B+,ICICI Lombard,Active,2023-05-30,normalized_phone
+PAT-0118,Neha,Choudhary,2015-06-17,Male,8105648149,neha.choudhary118@example.com,AAD100934442,Chennai,Tamil Nadu,B+,ICICI Lombard,Active,2023-12-08,standardized_date:registered_date
+PAT-0119,Deepak,Mishra,1998-12-04,Male,6307562208,deepak.mishra119@example.com,AAD100942361,Hyderabad,Telangana,AB+,ICICI Lombard,Active,2025-11-08,normalized_phone
+PAT-0120,Kavya,Reddy,1987-11-02,Female,6617445187,kavya.reddy120@example.com,AAD100950280,Delhi,Delhi,B-,CareHealth,Active,2024-04-02,trimmed_whitespace:first_name; standardized_date:registered_date
+PAT-0121,Suresh,Gupta,2001-09-25,Female,9038505064,suresh.gupta121@example.com,AAD100958199,Hyderabad,Telangana,B+,ICICI Lombard,Active,2023-11-05,standardized_date:registered_date; normalized_phone
+PAT-0124,Rohan,Mehta,1977-07-17,Female,7067883171,rohan.mehta124@example.com,AAD100981956,Mumbai,Maharashtra,AB+,ICICI Lombard,Active,2024-09-04,standardized_date:registered_date; normalized_gender
+PAT-0125,Rohan,Mishra,1992-05-27,Female,7721510702,rohan.mishra125@example.com,AAD100989875,Bengaluru,Karnataka,AB+,HDFC Ergo,Active,2023-02-14,standardized_date:registered_date; lowercased_email
+PAT-0126,Arjun,Singh,1983-03-02,Female,9014626383,arjun.singh126@example.com,AAD100997794,Hyderabad,Telangana,O-,CareHealth,Active,2024-08-27,standardized_date:date_of_birth
+PAT-0127,Swati,Mishra,1987-06-13,Other,7040785932,swati.mishra127@example.com,AAD101005713,Chennai,Tamil Nadu,B-,Self-Pay,Active,2024-01-04,standardized_date:registered_date; lowercased_email; normalized_phone
+PAT-0129,Lakshmi,Nair,1976-12-06,Female,7185156915,lakshmi.nair129@example.com,AAD101021551,Pune,Maharashtra,AB-,ICICI Lombard,Active,2023-05-02,standardized_date:registered_date; normalized_phone
+PAT-0130,Harsh,Desai,2005-06-08,Other,8220969029,harsh.desai130@example.com,AAD101029470,Delhi,Delhi,AB-,HDFC Ergo,Active,2025-02-13,standardized_date:date_of_birth
+PAT-0131,Kavya,Joshi,1965-11-03,Female,7315410067,kavya.joshi131@example.com,AAD101037389,Pune,Maharashtra,O-,Self-Pay,Active,2025-07-03,standardized_date:date_of_birth; standardized_date:registered_date; normalized_phone
+PAT-0132,Lakshmi,Mishra,1996-11-08,Male,6405411526,lakshmi.mishra132@example.com,AAD101045308,Delhi,Delhi,AB-,StarHealth,Active,2025-07-13,normalized_phone
+PAT-0133,Riya,Kapoor,1965-01-04,Female,9884443106,riya.kapoor133@example.com,AAD101053227,Pune,Maharashtra,A-,ICICI Lombard,Active,2024-02-25,standardized_date:date_of_birth; lowercased_email
+PAT-0134,Divya,Gupta,1961-01-07,Female,9146774186,divya.gupta134@example.com,AAD101061146,Delhi,Delhi,AB-,CareHealth,Active,2024-08-20,standardized_date:date_of_birth; standardized_date:registered_date; lowercased_email
+PAT-0137,Rahul,Sharma,2005-12-20,Other,7999119148,rahul.sharma137@example.com,AAD101084903,Kolkata,West Bengal,AB-,StarHealth,Active,2023-08-19,standardized_date:date_of_birth
+PAT-0138,Riya,Desai,1998-12-13,Male,8307450544,riya.desai138@example.com,AAD101092822,Mumbai,Maharashtra,B-,HDFC Ergo,Active,2025-03-21,standardized_date:registered_date
+PAT-0139,Suresh,Joshi,1972-12-14,Other,9785082148,suresh.joshi139@example.com,AAD101100741,Bengaluru,Karnataka,B-,HDFC Ergo,Active,2024-01-20,standardized_date:date_of_birth; lowercased_email
+PAT-0140,Rahul,Verma,2013-06-23,Female,9861035797,rahul.verma140@example.com,AAD101108660,Hyderabad,Telangana,O+,StarHealth,Active,2024-07-15,standardized_date:date_of_birth
+PAT-0141,Neha,Mishra,2004-04-28,Other,8680072290,neha.mishra141@example.com,AAD101116579,Hyderabad,Telangana,O+,CareHealth,Active,2024-04-06,standardized_date:registered_date
+PAT-0142,Rahul,Singh,1968-08-10,Female,8899441715,rahul.singh142@example.com,AAD101124498,Kolkata,West Bengal,O+,HDFC Ergo,Active,2023-07-29,standardized_date:registered_date; normalized_phone
+PAT-0144,Tanvi,Menon,1966-05-04,Female,7513534655,tanvi.menon144@example.com,AAD101140336,Ahmedabad,Gujarat,A-,CareHealth,Active,2023-09-20,lowercased_email
+PAT-0145,Nandini,Das,1988-05-14,Male,7569725217,nandini.das145@example.com,AAD101148255,Mumbai,Maharashtra,O+,HDFC Ergo,Active,2023-11-05,standardized_date:date_of_birth; lowercased_email; normalized_phone
+PAT-0147,Nikhil,Kulkarni,1965-02-27,Female,9898562575,nikhil.kulkarni147@example.com,AAD101164093,Mumbai,Maharashtra,B-,HDFC Ergo,Active,2024-09-02,lowercased_email
+PAT-0150,Swati,Gupta,1999-08-11,Female,6197218114,swati.gupta150@example.com,AAD101187850,Hyderabad,Telangana,A-,HDFC Ergo,Active,2023-01-06,standardized_date:registered_date; normalized_phone
+PAT-0151,Kavya,Joshi,1982-12-04,Female,7255794155,kavya.joshi151@example.com,AAD101195769,Bengaluru,Karnataka,AB-,CareHealth,Active,2023-04-04,standardized_date:registered_date; normalized_phone
+PAT-0152,Ananya,Nair,1999-12-02,Female,9972965902,ananya.nair152@example.com,AAD101203688,Delhi,Delhi,O+,ICICI Lombard,Active,2023-08-01,standardized_date:registered_date; normalized_status_case; lowercased_email
+PAT-0153,Tanvi,Joshi,1988-09-23,Male,7756289002,tanvi.joshi153@example.com,AAD101211607,Bengaluru,Karnataka,AB-,ICICI Lombard,Active,2025-06-05,standardized_date:registered_date; lowercased_email
+PAT-0154,Priya,Bose,1969-09-21,Female,6779717751,priya.bose154@example.com,AAD101219526,Kolkata,West Bengal,A+,StarHealth,Active,2025-04-05,standardized_date:date_of_birth; standardized_date:registered_date; normalized_gender
+PAT-0155,Varun,Kulkarni,2011-09-18,Male,8037589975,varun.kulkarni155@example.com,AAD101227445,Hyderabad,Telangana,O-,ICICI Lombard,Active,2025-07-23,lowercased_email
+PAT-0156,Ananya,Verma,2012-03-16,Male,7316373516,ananya.verma156@example.com,AAD101235364,Delhi,Delhi,AB-,CareHealth,Active,2025-04-18,trimmed_whitespace:first_name; standardized_date:registered_date; normalized_phone
+PAT-0159,Pooja,Menon,1973-07-26,Other,9200342442,pooja.menon159@example.com,AAD101259121,Mumbai,Maharashtra,AB-,StarHealth,Active,2025-12-06,lowercased_email; normalized_phone
+PAT-0160,Sneha,Mehta,2002-11-18,Female,8066658004,sneha.mehta160@example.com,AAD101267040,Kolkata,West Bengal,O-,Self-Pay,Active,2024-05-01,standardized_date:date_of_birth
+PAT-0161,Suresh,Gupta,1973-08-06,Male,6606484229,suresh.gupta161@example.com,AAD101274959,Bengaluru,Karnataka,O-,Self-Pay,Inactive,2024-01-18,lowercased_email
+PAT-0162,Nikhil,Menon,1977-02-26,Female,7818268861,nikhil.menon162@example.com,AAD101282878,Pune,Maharashtra,B-,Self-Pay,Active,2025-12-12,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0163,Manish,Sharma,1962-11-12,Other,7056164840,manish.sharma163@example.com,AAD101290797,Ahmedabad,Gujarat,A+,ICICI Lombard,Active,2024-05-07,standardized_date:date_of_birth
+PAT-0164,Karan,Patel,2015-02-06,Male,7613861207,karan.patel164@example.com,AAD101298716,Mumbai,Maharashtra,A-,Self-Pay,Active,2023-05-15,standardized_date:registered_date
+PAT-0165,Pooja,Das,1983-11-13,Male,6809190158,pooja.das165@example.com,AAD101306635,Kolkata,West Bengal,AB-,CareHealth,Active,2024-10-09,standardized_date:date_of_birth; normalized_phone
+PAT-0167,Karan,Nair,1965-03-08,Male,6878141413,karan.nair167@example.com,AAD101322473,Chennai,Tamil Nadu,B-,StarHealth,Active,2024-02-02,normalized_phone
+PAT-0169,Varun,Desai,1960-05-28,Other,6108099693,varun.desai169@example.com,AAD101338311,Delhi,Delhi,B+,ICICI Lombard,Active,2024-02-07,standardized_date:registered_date
+PAT-0171,Rohan,Singh,1978-04-02,Male,8677005184,rohan.singh171@example.com,AAD101354149,Hyderabad,Telangana,AB+,ICICI Lombard,Active,2025-11-26,standardized_date:registered_date
+PAT-0172,Rohan,Bose,1971-07-08,Male,8779082723,rohan.bose172@example.com,AAD101362068,Kolkata,West Bengal,A-,HDFC Ergo,Active,2024-12-23,trimmed_whitespace:first_name
+PAT-0173,Ananya,Choudhary,1998-08-16,Female,9030299228,ananya.choudhary173@example.com,AAD101369987,Hyderabad,Telangana,AB+,Self-Pay,Active,2023-11-27,trimmed_whitespace:first_name
+PAT-0175,Kabir,Bose,2010-09-22,Male,7799088117,kabir.bose175@example.com,AAD101385825,Kolkata,West Bengal,AB+,Self-Pay,Active,2023-11-03,standardized_date:date_of_birth; standardized_date:registered_date
+PAT-0176,Harsh,Bose,1982-04-26,Male,6624731498,harsh.bose176@example.com,AAD101393744,Ahmedabad,Gujarat,A-,Self-Pay,Active,2025-02-19,normalized_status_case
+PAT-0177,Siddharth,Kapoor,1978-02-05,Female,9959463688,siddharth.kapoor177@example.com,AAD101401663,Kolkata,West Bengal,O-,CareHealth,Active,2024-06-03,standardized_date:registered_date
+PAT-0178,Tanvi,Reddy,2002-04-15,Female,9589026012,tanvi.reddy178@example.com,AAD101409582,Delhi,Delhi,A-,Self-Pay,Inactive,2023-07-25,standardized_date:registered_date
+PAT-0180,Aditya,Rao,1997-07-13,Other,6184895543,aditya.rao180@example.com,AAD101425420,Hyderabad,Telangana,B+,CareHealth,Active,2025-11-26,lowercased_email; normalized_phone
+PAT-0181,Varun,Reddy,1956-12-09,Other,6819600133,varun.reddy1@example.com,AAD100007919,Hyderabad,Telangana,AB+,Self-Pay,Active,2025-05-12,normalized_phone
+PAT-0183,Sneha,Mehta,1992-04-01,Male,6518347382,sneha.mehta8@example.com,AAD100063352,Bengaluru,Karnataka,AB+,ICICI Lombard,Active,2025-05-12,standardized_date:date_of_birth
+PAT-0188,Aarav,Das,1972-01-19,Female,8395339421,aarav.das41@example.com,AAD100324679,Mumbai,Maharashtra,O-,Self-Pay,Active,2025-05-12,lowercased_email
+PAT-0190,NIKHIL,Menon,1958-12-11,Other,6714163356,nikhil.menon11@example.com,AAD100087109,Mumbai,Maharashtra,A-,CareHealth,Active,2025-06-18,standardized_date:date_of_birth; lowercased_email
+PAT-0191,MEERA,Mehta,1969-01-22,Male,8880434165,meera.mehta16@example.com,AAD100126704,Hyderabad,Telangana,O-,ICICI Lombard,Active,2025-06-18,standardized_date:date_of_birth
+PAT-0192,SNEHA,Sharma,2013-07-19,Female,6827553942,sneha.sharma23@example.com,AAD100182137,Mumbai,Maharashtra,A-,CareHealth,Active,2025-06-18,standardized_date:date_of_birth; normalized_status_case
+PAT-0195,Rahul,Sharma,2001-12-09,Female,8893252880,alt_rahul.sharma6@example.com,AAD100047514,Delhi,Delhi,O+,HDFC Ergo,Active,2025-07-21,normalized_status_case
+PAT-0197,Meera,Sharma,2000-09-05,Female,8271094777,alt_meera.sharma29@example.com,AAD100229651,Chennai,Tamil Nadu,A-,CareHealth,Active,2025-07-21,standardized_date:date_of_birth
+PAT-0198,Aditya,Malhotra,2014-06-28,Male,7605766270,alt_aditya.malhotra37@example.com,AAD100293003,Hyderabad,Telangana,AB-,StarHealth,Active,2025-07-21,standardized_date:date_of_birth

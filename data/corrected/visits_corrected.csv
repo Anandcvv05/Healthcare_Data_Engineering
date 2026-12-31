@@ -1,0 +1,68 @@
+visit_id,appointment_id,patient_id,department_id,doctor_id,visit_datetime,visit_type,diagnosis,icd10_code,consultation_minutes,chief_complaint,correction_notes
+VIS-00002,APT-00002,PAT-0193,DEPT-003,DOC-122,2024-02-25 15:02:00,Emergency,Asthma,J45,78,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00007,APT-00007,PAT-0125,DEPT-005,DOC-127,2024-09-13 14:18:00,Emergency,Coronary Artery Disease,I25,37,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00011,APT-00011,PAT-0168,DEPT-005,DOC-124,2024-09-30 13:27:00,Teleconsult,Osteoarthritis,M19,36,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00013,APT-00013,PAT-0102,DEPT-002,DOC-125,2024-04-07 15:38:00,Emergency,Osteoarthritis,M19,69,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00014,APT-00014,PAT-0022,DEPT-009,DOC-117,2024-11-12 11:42:00,Follow-Up,UTI,N39,83,Symptoms related to uti,standardized_timestamp:visit_datetime
+VIS-00015,APT-00015,PAT-0084,DEPT-010,DOC-118,2025-04-23 17:25:00,Emergency,Hypertension,I10,50,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00016,APT-00016,PAT-0162,DEPT-009,DOC-115,2025-06-20 13:58:00,Teleconsult,Asthma,J45,25,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00025,APT-00025,PAT-0118,DEPT-002,DOC-111,2025-06-17 16:01:00,Follow-Up,Coronary Artery Disease,I25,24,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00026,APT-00026,PAT-0191,DEPT-002,DOC-128,2024-09-16 19:02:00,Outpatient,Fracture of Radius,S52,84,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00031,APT-00031,PAT-0049,DEPT-003,DOC-130,2025-07-10 14:10:00,Emergency,Acute Bronchitis,J20,44,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00032,APT-00032,PAT-0116,DEPT-005,DOC-124,2024-09-26 15:33:00,Teleconsult,Coronary Artery Disease,I25,90,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00033,APT-00033,PAT-0159,DEPT-004,DOC-125,2024-11-24 19:05:00,Teleconsult,Type 2 Diabetes,E11,39,Symptoms related to type 2 diabetes,standardized_timestamp:visit_datetime
+VIS-00035,APT-00035,PAT-0052,DEPT-002,DOC-122,2025-05-12 09:19:00,Teleconsult,Acute Bronchitis,J20,16,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00038,APT-00038,PAT-0133,DEPT-002,DOC-108,2024-04-13 16:54:00,Teleconsult,Acute Bronchitis,J20,57,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00045,APT-00045,PAT-0045,DEPT-010,DOC-113,2025-12-07 17:54:00,Emergency,Type 2 Diabetes,E11,41,Symptoms related to type 2 diabetes,standardized_timestamp:visit_datetime
+VIS-00047,APT-00047,PAT-0014,DEPT-005,DOC-105,2025-06-20 13:32:00,Outpatient,Asthma,J45,40,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00048,APT-00048,PAT-0115,DEPT-002,DOC-116,2024-08-15 13:23:00,Follow-Up,Gastroenteritis,A09,46,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00049,APT-00049,PAT-0068,DEPT-002,DOC-107,2025-02-12 20:44:00,Outpatient,Asthma,J45,88,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00051,APT-00051,PAT-0094,DEPT-006,DOC-112,2024-07-14 13:26:00,Emergency,Acute Bronchitis,J20,46,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00054,APT-00054,PAT-0053,DEPT-005,DOC-113,2025-07-15 17:46:00,Outpatient,Coronary Artery Disease,I25,67,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00057,APT-00057,PAT-0153,DEPT-002,DOC-102,2024-07-09 17:09:00,Teleconsult,Asthma,J45,58,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00060,APT-00060,PAT-0134,DEPT-004,DOC-120,2025-03-03 17:23:00,Follow-Up,Asthma,J45,75,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00063,APT-00063,PAT-0106,DEPT-009,DOC-105,2024-11-06 19:41:00,Outpatient,Osteoarthritis,M19,42,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00065,APT-00065,PAT-0183,DEPT-006,DOC-102,2024-07-07 16:23:00,Outpatient,Hypertension,I10,15,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00069,APT-00069,PAT-0049,DEPT-005,DOC-120,2025-03-26 13:05:00,Emergency,Osteoarthritis,M19,39,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00082,APT-00082,PAT-0189,DEPT-004,DOC-121,2025-09-22 14:33:00,Follow-Up,Hypertension,I10,68,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00085,APT-00085,PAT-0040,DEPT-010,DOC-117,2025-07-03 15:49:00,Outpatient,Hypertension,I10,77,,standardized_timestamp:visit_datetime
+VIS-00091,APT-00091,PAT-0118,DEPT-009,DOC-120,2025-06-18 09:09:00,Emergency,Fracture of Radius,S52,70,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00092,APT-00092,PAT-0027,DEPT-005,DOC-109,2024-01-24 18:39:00,Outpatient,Hypertension,I10,69,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00096,APT-00096,PAT-0158,DEPT-006,DOC-115,2024-11-15 11:31:00,Teleconsult,Osteoarthritis,M19,66,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00098,APT-00098,PAT-0101,DEPT-003,DOC-116,2025-11-12 20:32:00,Teleconsult,Gastroenteritis,A09,30,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00100,APT-00100,PAT-0078,DEPT-010,DOC-113,2025-02-14 11:56:00,Teleconsult,Hypertension,I10,64,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00105,APT-00105,PAT-0112,DEPT-006,DOC-102,2024-04-01 18:27:00,Follow-Up,Fracture of Radius,S52,63,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00106,APT-00106,PAT-0001,DEPT-006,DOC-121,2024-04-22 08:21:00,Follow-Up,Type 2 Diabetes,E11,88,Symptoms related to type 2 diabetes,standardized_timestamp:visit_datetime
+VIS-00107,APT-00107,PAT-0098,DEPT-009,DOC-113,2025-07-12 18:40:00,Outpatient,Coronary Artery Disease,I25,54,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00111,APT-00111,PAT-0140,DEPT-006,DOC-116,2024-02-04 17:57:00,Emergency,Acute Bronchitis,J20,22,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00116,APT-00116,PAT-0071,DEPT-005,DOC-122,2024-01-15 17:39:00,Follow-Up,Hypertension,I10,81,Symptoms related to hypertension,standardized_timestamp:visit_datetime
+VIS-00120,APT-00120,PAT-0122,DEPT-005,DOC-122,2024-05-28 08:31:00,Follow-Up,Acute Bronchitis,J20,30,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00124,APT-00124,PAT-0153,DEPT-004,DOC-113,2025-09-05 19:05:00,Teleconsult,UTI,N39,59,Symptoms related to uti,standardized_timestamp:visit_datetime
+VIS-00133,APT-00133,PAT-0022,DEPT-010,DOC-108,2024-07-13 08:56:00,Teleconsult,Gastroenteritis,A09,86,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00137,APT-00137,PAT-0028,DEPT-002,DOC-124,2025-05-24 09:42:00,Follow-Up,Gastroenteritis,A09,55,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00139,APT-00139,PAT-0044,DEPT-006,DOC-104,2025-07-20 15:35:00,Follow-Up,Asthma,J45,33,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00140,APT-00140,PAT-0005,DEPT-010,DOC-119,2024-03-23 08:24:00,Emergency,Asthma,J45,51,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00143,APT-00143,PAT-0159,DEPT-006,DOC-126,2025-07-06 16:00:00,Outpatient,Migraine,G43,63,Symptoms related to migraine,standardized_timestamp:visit_datetime
+VIS-00144,APT-00144,PAT-0128,DEPT-003,DOC-111,2024-06-12 08:44:00,Emergency,Coronary Artery Disease,I25,21,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00149,APT-00149,PAT-0120,DEPT-010,DOC-106,2025-03-04 21:14:00,Follow-Up,Asthma,J45,76,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00150,APT-00150,PAT-0148,DEPT-004,DOC-116,2024-03-29 17:26:00,Follow-Up,Coronary Artery Disease,I25,16,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00151,APT-00151,PAT-0189,DEPT-004,DOC-105,2024-09-10 14:39:00,Emergency,Acute Bronchitis,J20,69,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00152,APT-00152,PAT-0012,DEPT-001,DOC-127,2025-04-26 14:56:00,Outpatient,Asthma,J45,21,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00158,APT-00158,PAT-0036,DEPT-006,DOC-128,2024-09-01 18:56:00,Teleconsult,UTI,N39,64,Symptoms related to uti,standardized_timestamp:visit_datetime
+VIS-00161,APT-00161,PAT-0074,DEPT-002,DOC-128,2024-04-21 12:31:00,Outpatient,Fracture of Radius,S52,23,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00171,APT-00171,PAT-0051,DEPT-001,DOC-116,2024-03-26 18:25:00,Outpatient,Acute Bronchitis,J20,73,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00176,APT-00176,PAT-0075,DEPT-010,DOC-108,2024-02-13 17:51:00,Emergency,Osteoarthritis,M19,49,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00184,APT-00184,PAT-0177,DEPT-006,DOC-124,2024-05-22 17:41:00,Follow-Up,Asthma,J45,71,Symptoms related to asthma,standardized_timestamp:visit_datetime
+VIS-00191,APT-00191,PAT-0105,DEPT-002,DOC-112,2024-11-17 15:43:00,Teleconsult,Fracture of Radius,S52,20,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00202,APT-00202,PAT-0122,DEPT-003,DOC-120,2025-06-02 14:40:00,Follow-Up,Asthma,J45,32,,standardized_timestamp:visit_datetime
+VIS-00204,APT-00204,PAT-0110,DEPT-006,DOC-121,2024-12-31 13:02:00,Emergency,Osteoarthritis,M19,35,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00208,APT-00208,PAT-0138,DEPT-004,DOC-108,2024-10-21 08:33:00,Teleconsult,Coronary Artery Disease,I25,58,Symptoms related to coronary artery disease,standardized_timestamp:visit_datetime
+VIS-00231,APT-00231,PAT-0098,DEPT-003,DOC-122,2025-03-17 17:19:00,Teleconsult,Fracture of Radius,S52,36,Symptoms related to fracture of radius,standardized_timestamp:visit_datetime
+VIS-00238,APT-00238,PAT-0133,DEPT-006,DOC-128,2025-03-22 14:05:00,Follow-Up,Osteoarthritis,M19,25,Symptoms related to osteoarthritis,standardized_timestamp:visit_datetime
+VIS-00241,APT-00241,PAT-0073,DEPT-003,DOC-117,2024-06-21 17:21:00,Follow-Up,UTI,N39,63,Symptoms related to uti,standardized_timestamp:visit_datetime
+VIS-00243,APT-00243,PAT-0083,DEPT-003,DOC-120,2024-01-30 15:54:00,Emergency,Gastroenteritis,A09,72,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00245,APT-00245,PAT-0024,DEPT-009,DOC-106,2024-09-18 11:57:00,Teleconsult,Acute Bronchitis,J20,87,Symptoms related to acute bronchitis,standardized_timestamp:visit_datetime
+VIS-00246,APT-00246,PAT-0166,DEPT-003,DOC-129,2024-05-03 15:46:00,Emergency,Migraine,G43,54,Symptoms related to migraine,standardized_timestamp:visit_datetime
+VIS-00248,APT-00248,PAT-0095,DEPT-003,DOC-122,2025-03-20 09:06:00,Emergency,Gastroenteritis,A09,82,Symptoms related to gastroenteritis,standardized_timestamp:visit_datetime
+VIS-00252,APT-00252,PAT-0101,DEPT-001,DOC-125,2024-03-26 19:42:00,Teleconsult,Type 2 Diabetes,E11,32,Symptoms related to type 2 diabetes,standardized_timestamp:visit_datetime
+VIS-00260,APT-00260,PAT-0060,DEPT-001,DOC-121,2025-06-24 14:41:00,Emergency,UTI,N39,69,Symptoms related to uti,standardized_timestamp:visit_datetime

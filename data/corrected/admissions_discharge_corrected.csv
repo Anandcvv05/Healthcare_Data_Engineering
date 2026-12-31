@@ -1,0 +1,37 @@
+admission_id,visit_id,patient_id,department_id,ward,bed_number,admission_type,admission_datetime,discharge_datetime,discharge_summary,status,correction_notes
+ADM-00001,VIS-00084,PAT-0102,DEPT-001,Ward-C,B-419,Emergency,2024-06-28 19:13:00,2024-06-30 23:13:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00003,VIS-00209,PAT-0184,DEPT-002,Ward-A,B-268,Elective,2025-08-29 17:30:00,2025-09-04 05:30:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00011,VIS-00001,PAT-0124,DEPT-006,Ward-C,B-262,Elective,2025-09-27 18:06:00,,,Admitted,standardized_timestamp:admission_datetime
+ADM-00012,VIS-00088,PAT-0106,DEPT-002,Ward-ICU,B-258,Elective,2025-05-23 17:57:00,2025-05-25 03:57:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00017,VIS-00066,PAT-0070,DEPT-009,Ward-B,B-244,Transfer,2024-08-15 21:38:00,,,Admitted,standardized_timestamp:admission_datetime
+ADM-00018,VIS-00083,PAT-0177,DEPT-005,Ward-ICU,B-131,Emergency,2024-09-17 17:51:00,2024-09-23 02:51:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime; standardized_timestamp:discharge_datetime; normalized_status_case
+ADM-00022,VIS-00103,PAT-0084,DEPT-010,Ward-B,B-321,Elective,2025-10-22 15:40:00,2025-10-30 21:40:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00026,VIS-00180,PAT-0014,DEPT-005,Ward-B,B-201,Emergency,2025-01-04 21:40:00,2025-01-13 03:40:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00027,VIS-00006,PAT-0143,DEPT-009,Ward-C,B-376,Transfer,2025-01-25 16:43:00,,,Cancelled,standardized_timestamp:admission_datetime
+ADM-00028,VIS-00233,PAT-0121,DEPT-003,Ward-A,B-331,Elective,2024-11-27 22:52:00,2024-12-08 10:52:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00029,VIS-00043,PAT-0055,DEPT-006,Ward-B,B-116,Emergency,2024-01-23 22:18:00,2024-01-27 06:18:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00030,VIS-00093,PAT-0172,DEPT-002,Ward-A,B-436,Transfer,2024-10-06 13:04:00,2024-10-14 19:04:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00032,VIS-00193,PAT-0075,DEPT-009,Ward-B,B-237,Transfer,2024-07-13 00:48:00,2024-07-17 06:48:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00036,VIS-00068,PAT-0134,DEPT-002,Ward-A,B-429,Transfer,2025-04-07 12:25:00,2025-04-16 14:25:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00037,VIS-00032,PAT-0116,DEPT-005,Ward-B,B-375,Elective,2024-09-26 18:33:00,2024-10-06 20:33:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00040,VIS-00110,PAT-0091,DEPT-004,Ward-B,B-119,Emergency,2024-07-09 21:11:00,2024-07-15 04:11:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime; standardized_timestamp:discharge_datetime
+ADM-00043,VIS-00009,PAT-0148,DEPT-003,Ward-B,B-365,Transfer,2024-10-18 15:51:00,2024-10-28 19:51:00,,Transferred,standardized_timestamp:admission_datetime
+ADM-00045,VIS-00179,PAT-0178,DEPT-002,Ward-ICU,B-337,Elective,2025-01-17 13:48:00,,,Admitted,normalized_status_case
+ADM-00049,VIS-00202,PAT-0122,DEPT-003,Ward-A,B-202,Transfer,2025-06-02 19:40:00,2025-06-04 20:40:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00051,VIS-00107,PAT-0098,DEPT-009,Ward-ICU,B-443,Elective,2025-07-12 19:40:00,2025-07-14 02:40:00,,Transferred,normalized_status_case
+ADM-00052,VIS-00239,PAT-0014,DEPT-004,Ward-A,B-147,Transfer,2024-06-01 17:33:00,2024-06-07 22:33:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime; standardized_timestamp:discharge_datetime
+ADM-00054,VIS-00121,PAT-0025,DEPT-006,Ward-A,B-368,Transfer,2025-03-18 18:53:00,2025-03-29 02:53:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00055,VIS-00194,PAT-0102,DEPT-010,Ward-B,B-294,Transfer,2025-06-19 13:36:00,2025-06-23 18:36:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00060,VIS-00198,PAT-0098,DEPT-006,Ward-ICU,B-285,Elective,2024-06-05 22:25:00,2024-06-09 00:25:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00064,VIS-00067,PAT-0118,DEPT-004,Ward-C,B-288,Elective,2025-03-14 00:21:00,,,Admitted,standardized_timestamp:admission_datetime
+ADM-00065,VIS-00153,PAT-0022,DEPT-001,Ward-ICU,B-124,Elective,2025-12-10 16:42:00,2025-12-15 22:42:00,Recovered and stable,Discharged,normalized_status_case
+ADM-00066,VIS-00138,PAT-0176,DEPT-003,Ward-C,B-355,Emergency,2024-11-26 01:33:00,,,Admitted,normalized_status_case
+ADM-00067,VIS-00147,PAT-0057,DEPT-002,Ward-ICU,B-213,Transfer,2025-04-27 15:29:00,,,Admitted,standardized_timestamp:admission_datetime
+ADM-00068,VIS-00251,PAT-0170,DEPT-005,Ward-C,B-341,Emergency,2024-12-29 18:00:00,2025-01-02 21:00:00,Recovered and stable,Discharged,standardized_timestamp:discharge_datetime
+ADM-00069,VIS-00140,PAT-0005,DEPT-010,Ward-A,B-146,Elective,2024-03-23 14:24:00,2024-03-28 15:24:00,,Transferred,standardized_timestamp:discharge_datetime
+ADM-00072,VIS-00203,PAT-0083,DEPT-001,Ward-A,B-395,Elective,2024-01-29 16:37:00,2024-01-30 18:37:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00075,VIS-00250,PAT-0064,DEPT-009,Ward-ICU,B-232,Transfer,2024-10-29 20:08:00,2024-10-30 21:08:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00076,VIS-00258,PAT-0121,DEPT-001,Ward-C,B-251,Emergency,2025-04-05 16:36:00,2025-04-15 04:36:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00078,VIS-00142,PAT-0184,DEPT-010,Ward-B,B-343,Emergency,2025-09-18 20:15:00,2025-09-21 06:15:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime; standardized_timestamp:discharge_datetime
+ADM-00081,VIS-00070,PAT-0119,DEPT-010,Ward-A,B-308,Elective,2024-04-02 12:22:00,2024-04-05 19:22:00,Recovered and stable,Discharged,standardized_timestamp:admission_datetime
+ADM-00083,VIS-00114,PAT-0075,DEPT-003,Ward-C,B-308,Emergency,2024-02-06 23:13:00,2024-02-14 10:13:00,Recovered and stable,Discharged,normalized_status_case

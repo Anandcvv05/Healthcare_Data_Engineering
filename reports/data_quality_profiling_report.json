@@ -1,0 +1,891 @@
+{
+  "generated_at": "2026-12-31T10:25:47",
+  "summary": {
+    "total_datasets": 10,
+    "total_raw_records": 1981,
+    "total_clean_records": 1938,
+    "total_corrected_records": 699,
+    "total_quarantined_records": 43,
+    "pass_rate_pct": 97.83
+  },
+  "patient_identity_resolution": {
+    "clean_patient_records": 198,
+    "canonical_patients": 180,
+    "duplicate_identities_resolved": 18,
+    "match_rule_breakdown": {
+      "PRIMARY_RECORD": 180,
+      "EXACT_NAME_DOB_PHONE": 9,
+      "EMAIL_DOB": 6,
+      "TRANSITIVE_MATCH": 3
+    }
+  },
+  "inspections": [
+    {
+      "dataset": "department_master",
+      "raw_rows": 12,
+      "raw_columns": 7,
+      "columns": [
+        "Department ID",
+        "Dept Name",
+        "Building Block",
+        "Head of Dept",
+        "Bed Capacity",
+        "Status ",
+        "Created Date"
+      ],
+      "dtypes": {
+        "Department ID": "object",
+        "Dept Name": "object",
+        "Building Block": "object",
+        "Head of Dept": "object",
+        "Bed Capacity": "int64",
+        "Status ": "object",
+        "Created Date": "object"
+      },
+      "total_null_cells": 1,
+      "null_counts_by_column": {
+        "Head of Dept": 1
+      },
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Department ID": "DEPT-001",
+          "Dept Name": "Cardiology",
+          "Building Block": "Block A",
+          "Head of Dept": "Dr. Rajesh Nair",
+          "Bed Capacity": 45,
+          "Status ": "Active",
+          "Created Date": "2020-01-15"
+        },
+        {
+          "Department ID": "DEPT-002",
+          "Dept Name": "General Medicine",
+          "Building Block": "Block B",
+          "Head of Dept": "Dr. Sunita Rao",
+          "Bed Capacity": 60,
+          "Status ": " active ",
+          "Created Date": "2019-06-01"
+        },
+        {
+          "Department ID": "DEPT-003",
+          "Dept Name": "Orthopedics",
+          "Building Block": "Block C",
+          "Head of Dept": "Dr. Vikram Joshi",
+          "Bed Capacity": 35,
+          "Status ": "Active",
+          "Created Date": "10/09/2020"
+        }
+      ]
+    },
+    {
+      "dataset": "patient_master",
+      "raw_rows": 205,
+      "raw_columns": 14,
+      "columns": [
+        "Patient ID",
+        "First Name ",
+        "Last Name",
+        "Date of Birth",
+        "Gender",
+        "Phone Number",
+        "Email Address",
+        "National ID",
+        "City",
+        "State",
+        "Blood Group",
+        "Insurance Provider",
+        "Status",
+        "Registered Date"
+      ],
+      "dtypes": {
+        "Patient ID": "object",
+        "First Name ": "object",
+        "Last Name": "object",
+        "Date of Birth": "object",
+        "Gender": "object",
+        "Phone Number": "object",
+        "Email Address": "object",
+        "National ID": "object",
+        "City": "object",
+        "State": "object",
+        "Blood Group": "object",
+        "Insurance Provider": "object",
+        "Status": "object",
+        "Registered Date": "object"
+      },
+      "total_null_cells": 10,
+      "null_counts_by_column": {
+        "Patient ID": 1,
+        "First Name ": 1,
+        "Email Address": 5,
+        "Blood Group": 3
+      },
+      "exact_duplicate_rows": 3,
+      "sample_records": [
+        {
+          "Patient ID": "PAT-0001",
+          "First Name ": "Varun",
+          "Last Name": "Reddy",
+          "Date of Birth": "1956-12-09",
+          "Gender": "Other",
+          "Phone Number": "+91-68196 00133",
+          "Email Address": "varun.reddy1@example.com",
+          "National ID": "AAD100007919",
+          "City": "Hyderabad",
+          "State": "Telangana",
+          "Blood Group": "AB+",
+          "Insurance Provider": "HDFC Ergo",
+          "Status": "Active",
+          "Registered Date": "2024-04-02"
+        },
+        {
+          "Patient ID": "PAT-0002",
+          "First Name ": "Nandini",
+          "Last Name": "Sharma",
+          "Date of Birth": "23/03/2003",
+          "Gender": "Female",
+          "Phone Number": "7511615594",
+          "Email Address": "NANDINI.SHARMA2@EXAMPLE.COM",
+          "National ID": "AAD100015838",
+          "City": "Kolkata",
+          "State": "West Bengal",
+          "Blood Group": "O+",
+          "Insurance Provider": "Self-Pay",
+          "Status": "Active",
+          "Registered Date": "2024-11-27"
+        },
+        {
+          "Patient ID": "PAT-0003",
+          "First Name ": "Kabir",
+          "Last Name": "Patel",
+          "Date of Birth": "1957-11-08",
+          "Gender": "Other",
+          "Phone Number": "6647525534",
+          "Email Address": "kabir.patel3@example.com",
+          "National ID": "AAD100023757",
+          "City": "Chennai",
+          "State": "Tamil Nadu",
+          "Blood Group": "B-",
+          "Insurance Provider": "HDFC Ergo",
+          "Status": "Active",
+          "Registered Date": "2023-06-13"
+        }
+      ]
+    },
+    {
+      "dataset": "appointments",
+      "raw_rows": 327,
+      "raw_columns": 8,
+      "columns": [
+        "Appointment ID",
+        "Patient_ID",
+        "Department ID",
+        "Doctor ID",
+        "Appt DateTime",
+        "Appointment Type",
+        "Status",
+        "Reason for Visit"
+      ],
+      "dtypes": {
+        "Appointment ID": "object",
+        "Patient_ID": "object",
+        "Department ID": "object",
+        "Doctor ID": "object",
+        "Appt DateTime": "object",
+        "Appointment Type": "object",
+        "Status": "object",
+        "Reason for Visit": "object"
+      },
+      "total_null_cells": 0,
+      "null_counts_by_column": {},
+      "exact_duplicate_rows": 3,
+      "sample_records": [
+        {
+          "Appointment ID": "APT-00001",
+          "Patient_ID": "PAT-0124",
+          "Department ID": "DEPT-006",
+          "Doctor ID": "DOC-130",
+          "Appt DateTime": "2025-09-27 15:30:00",
+          "Appointment Type": "Emergency",
+          "Status": "Completed",
+          "Reason for Visit": "Fracture of Radius"
+        },
+        {
+          "Appointment ID": "APT-00002",
+          "Patient_ID": "PAT-0193",
+          "Department ID": "DEPT-003",
+          "Doctor ID": "DOC-122",
+          "Appt DateTime": "2024-02-25 15:00:00",
+          "Appointment Type": "Outpatient",
+          "Status": "Completed",
+          "Reason for Visit": "Acute Bronchitis"
+        },
+        {
+          "Appointment ID": "APT-00003",
+          "Patient_ID": "PAT-0179",
+          "Department ID": "DEPT-010",
+          "Doctor ID": "DOC-112",
+          "Appt DateTime": "19/11/2024 08:15",
+          "Appointment Type": "Emergency",
+          "Status": "Completed",
+          "Reason for Visit": "UTI"
+        }
+      ]
+    },
+    {
+      "dataset": "visits",
+      "raw_rows": 265,
+      "raw_columns": 11,
+      "columns": [
+        "Visit ID",
+        "Appointment ID",
+        "Patient ID",
+        "Dept ID",
+        "Doctor ID",
+        "Visit DateTime",
+        "Visit Type",
+        "Diagnosis",
+        "ICD10 Code",
+        "Consultation Minutes",
+        "Chief Complaint"
+      ],
+      "dtypes": {
+        "Visit ID": "object",
+        "Appointment ID": "object",
+        "Patient ID": "object",
+        "Dept ID": "object",
+        "Doctor ID": "object",
+        "Visit DateTime": "object",
+        "Visit Type": "object",
+        "Diagnosis": "object",
+        "ICD10 Code": "object",
+        "Consultation Minutes": "int64",
+        "Chief Complaint": "object"
+      },
+      "total_null_cells": 14,
+      "null_counts_by_column": {
+        "Chief Complaint": 14
+      },
+      "exact_duplicate_rows": 2,
+      "sample_records": [
+        {
+          "Visit ID": "VIS-00001",
+          "Appointment ID": "APT-00001",
+          "Patient ID": "PAT-0124",
+          "Dept ID": "DEPT-006",
+          "Doctor ID": "DOC-130",
+          "Visit DateTime": "2025-09-27 16:06:00",
+          "Visit Type": "Follow-Up",
+          "Diagnosis": "UTI",
+          "ICD10 Code": "N39",
+          "Consultation Minutes": 57,
+          "Chief Complaint": "Symptoms related to uti"
+        },
+        {
+          "Visit ID": "VIS-00002",
+          "Appointment ID": "APT-00002",
+          "Patient ID": "PAT-0193",
+          "Dept ID": "DEPT-003",
+          "Doctor ID": "DOC-122",
+          "Visit DateTime": "25/02/2024 15:02",
+          "Visit Type": "Emergency",
+          "Diagnosis": "Asthma",
+          "ICD10 Code": "J45",
+          "Consultation Minutes": 78,
+          "Chief Complaint": "Symptoms related to asthma"
+        },
+        {
+          "Visit ID": "VIS-00003",
+          "Appointment ID": "APT-00003",
+          "Patient ID": "PAT-0179",
+          "Dept ID": "DEPT-010",
+          "Doctor ID": "DOC-112",
+          "Visit DateTime": "2024-11-19 08:44:00",
+          "Visit Type": "Emergency",
+          "Diagnosis": "Coronary Artery Disease",
+          "ICD10 Code": "I25",
+          "Consultation Minutes": 42,
+          "Chief Complaint": "Symptoms related to coronary artery disease"
+        }
+      ]
+    },
+    {
+      "dataset": "lab_orders",
+      "raw_rows": 224,
+      "raw_columns": 10,
+      "columns": [
+        "Lab Order ID",
+        "Visit ID",
+        "Patient ID",
+        "Ordering Dept ID",
+        "Test Name",
+        "Test Category",
+        "Order DateTime",
+        "Result DateTime",
+        "Result Value",
+        "Status"
+      ],
+      "dtypes": {
+        "Lab Order ID": "object",
+        "Visit ID": "object",
+        "Patient ID": "object",
+        "Ordering Dept ID": "object",
+        "Test Name": "object",
+        "Test Category": "object",
+        "Order DateTime": "object",
+        "Result DateTime": "object",
+        "Result Value": "object",
+        "Status": "object"
+      },
+      "total_null_cells": 166,
+      "null_counts_by_column": {
+        "Result DateTime": 83,
+        "Result Value": 83
+      },
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Lab Order ID": "LAB-00001",
+          "Visit ID": "VIS-00147",
+          "Patient ID": "PAT-0057",
+          "Ordering Dept ID": "DEPT-002",
+          "Test Name": "ECG",
+          "Test Category": "Cardiology",
+          "Order DateTime": "2025-04-27 09:52:00",
+          "Result DateTime": null,
+          "Result Value": null,
+          "Status": "In-Progress"
+        },
+        {
+          "Lab Order ID": "LAB-00002",
+          "Visit ID": "VIS-00136",
+          "Patient ID": "PAT-0063",
+          "Ordering Dept ID": "DEPT-003",
+          "Test Name": "Lipid Panel",
+          "Test Category": "Biochemistry",
+          "Order DateTime": "2024-01-15 20:26:00",
+          "Result DateTime": null,
+          "Result Value": null,
+          "Status": "Ordered"
+        },
+        {
+          "Lab Order ID": "LAB-00003",
+          "Visit ID": "VIS-00076",
+          "Patient ID": "PAT-0159",
+          "Ordering Dept ID": "DEPT-004",
+          "Test Name": "ECG",
+          "Test Category": "Cardiology",
+          "Order DateTime": "2024-02-20 11:10:00",
+          "Result DateTime": "2024-02-22 11:10:00",
+          "Result Value": "Borderline",
+          "Status": "Completed"
+        }
+      ]
+    },
+    {
+      "dataset": "prescriptions",
+      "raw_rows": 233,
+      "raw_columns": 11,
+      "columns": [
+        "Prescription ID",
+        "Visit ID",
+        "Patient ID",
+        "Department ID",
+        "Medication Name",
+        "Dosage Form",
+        "Dosage Instructions",
+        "Quantity Prescribed",
+        "Duration Days",
+        "Prescribed Date",
+        "Status"
+      ],
+      "dtypes": {
+        "Prescription ID": "object",
+        "Visit ID": "object",
+        "Patient ID": "object",
+        "Department ID": "object",
+        "Medication Name": "object",
+        "Dosage Form": "object",
+        "Dosage Instructions": "object",
+        "Quantity Prescribed": "int64",
+        "Duration Days": "int64",
+        "Prescribed Date": "object",
+        "Status": "object"
+      },
+      "total_null_cells": 0,
+      "null_counts_by_column": {},
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Prescription ID": "RX-00001",
+          "Visit ID": "VIS-00219",
+          "Patient ID": "PAT-0045",
+          "Department ID": "DEPT-004",
+          "Medication Name": "Pantoprazole 40mg",
+          "Dosage Form": "Capsule",
+          "Dosage Instructions": "1 capsule daily",
+          "Quantity Prescribed": 30,
+          "Duration Days": 10,
+          "Prescribed Date": "2024-10-08",
+          "Status": "Dispensed"
+        },
+        {
+          "Prescription ID": "RX-00002",
+          "Visit ID": "VIS-00108",
+          "Patient ID": "PAT-0074",
+          "Department ID": "DEPT-003",
+          "Medication Name": "Salbutamol Inhaler",
+          "Dosage Form": "Inhaler",
+          "Dosage Instructions": "1 inhaler daily",
+          "Quantity Prescribed": 20,
+          "Duration Days": 30,
+          "Prescribed Date": "2024-05-17",
+          "Status": "Cancelled"
+        },
+        {
+          "Prescription ID": "RX-00003",
+          "Visit ID": "VIS-00148",
+          "Patient ID": "PAT-0118",
+          "Department ID": "DEPT-004",
+          "Medication Name": "Pantoprazole 40mg",
+          "Dosage Form": "Capsule",
+          "Dosage Instructions": "1 capsule daily",
+          "Quantity Prescribed": 30,
+          "Duration Days": 7,
+          "Prescribed Date": "2025/10/09",
+          "Status": "Cancelled"
+        }
+      ]
+    },
+    {
+      "dataset": "pharmacy_dispensing",
+      "raw_rows": 200,
+      "raw_columns": 10,
+      "columns": [
+        "Dispense ID",
+        "Prescription ID",
+        "Patient ID",
+        "Medication Name",
+        "Dispensed DateTime",
+        "Quantity Dispensed",
+        "Unit Price",
+        "Total Cost",
+        "Pharmacist ID",
+        "Status"
+      ],
+      "dtypes": {
+        "Dispense ID": "object",
+        "Prescription ID": "object",
+        "Patient ID": "object",
+        "Medication Name": "object",
+        "Dispensed DateTime": "object",
+        "Quantity Dispensed": "int64",
+        "Unit Price": "float64",
+        "Total Cost": "float64",
+        "Pharmacist ID": "object",
+        "Status": "object"
+      },
+      "total_null_cells": 0,
+      "null_counts_by_column": {},
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Dispense ID": "DSP-00001",
+          "Prescription ID": "RX-00001",
+          "Patient ID": "PAT-0045",
+          "Medication Name": "Pantoprazole 40mg",
+          "Dispensed DateTime": "2024-10-09 05:18:00",
+          "Quantity Dispensed": 15,
+          "Unit Price": 44.97,
+          "Total Cost": 674.55,
+          "Pharmacist ID": "PHM-22",
+          "Status": "Partial"
+        },
+        {
+          "Dispense ID": "DSP-00002",
+          "Prescription ID": "RX-00004",
+          "Patient ID": "PAT-0066",
+          "Medication Name": "Atorvastatin 10mg",
+          "Dispensed DateTime": "2024-03-02 19:59:00",
+          "Quantity Dispensed": 20,
+          "Unit Price": 83.85,
+          "Total Cost": 1677.0,
+          "Pharmacist ID": "PHM-20",
+          "Status": "Dispensed"
+        },
+        {
+          "Dispense ID": "DSP-00003",
+          "Prescription ID": "RX-00005",
+          "Patient ID": "PAT-0049",
+          "Medication Name": "Ibuprofen 400mg",
+          "Dispensed DateTime": "2024-01-20 23:59:00",
+          "Quantity Dispensed": 14,
+          "Unit Price": 46.91,
+          "Total Cost": 656.74,
+          "Pharmacist ID": "PHM-11",
+          "Status": "Dispensed"
+        }
+      ]
+    },
+    {
+      "dataset": "bills",
+      "raw_rows": 244,
+      "raw_columns": 13,
+      "columns": [
+        "Bill ID",
+        "Visit ID",
+        "Patient ID",
+        "Department ID",
+        "Bill Date",
+        "Consultation Fee",
+        "Lab Fee",
+        "Pharmacy Fee",
+        "Room Fee",
+        "Total Amount",
+        "Discount Amount",
+        "Net Amount",
+        "Status"
+      ],
+      "dtypes": {
+        "Bill ID": "object",
+        "Visit ID": "object",
+        "Patient ID": "object",
+        "Department ID": "object",
+        "Bill Date": "object",
+        "Consultation Fee": "float64",
+        "Lab Fee": "float64",
+        "Pharmacy Fee": "float64",
+        "Room Fee": "float64",
+        "Total Amount": "float64",
+        "Discount Amount": "float64",
+        "Net Amount": "float64",
+        "Status": "object"
+      },
+      "total_null_cells": 0,
+      "null_counts_by_column": {},
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Bill ID": "BIL-00001",
+          "Visit ID": "VIS-00001",
+          "Patient ID": "PAT-0124",
+          "Department ID": "DEPT-006",
+          "Bill Date": "29-Sep-2025",
+          "Consultation Fee": 709.73,
+          "Lab Fee": 1200.0,
+          "Pharmacy Fee": 180.0,
+          "Room Fee": 0.0,
+          "Total Amount": 2089.73,
+          "Discount Amount": 0.0,
+          "Net Amount": 2089.73,
+          "Status": "Paid"
+        },
+        {
+          "Bill ID": "BIL-00002",
+          "Visit ID": "VIS-00002",
+          "Patient ID": "PAT-0193",
+          "Department ID": "DEPT-003",
+          "Bill Date": "2024-02-27",
+          "Consultation Fee": 892.79,
+          "Lab Fee": 0.0,
+          "Pharmacy Fee": 0.0,
+          "Room Fee": 5000.0,
+          "Total Amount": 5892.79,
+          "Discount Amount": 589.28,
+          "Net Amount": 5303.51,
+          "Status": "Paid"
+        },
+        {
+          "Bill ID": "BIL-00003",
+          "Visit ID": "VIS-00003",
+          "Patient ID": "PAT-0179",
+          "Department ID": "DEPT-010",
+          "Bill Date": "2024-11-21",
+          "Consultation Fee": 1333.3,
+          "Lab Fee": 0.0,
+          "Pharmacy Fee": 450.0,
+          "Room Fee": 0.0,
+          "Total Amount": 1783.3,
+          "Discount Amount": 0.0,
+          "Net Amount": 1783.3,
+          "Status": "Paid"
+        }
+      ]
+    },
+    {
+      "dataset": "payments",
+      "raw_rows": 182,
+      "raw_columns": 8,
+      "columns": [
+        "Payment ID",
+        "Bill ID",
+        "Patient ID",
+        "Payment DateTime",
+        "Amount Paid",
+        "Payment Method",
+        "Transaction Ref",
+        "Status"
+      ],
+      "dtypes": {
+        "Payment ID": "object",
+        "Bill ID": "object",
+        "Patient ID": "object",
+        "Payment DateTime": "object",
+        "Amount Paid": "float64",
+        "Payment Method": "object",
+        "Transaction Ref": "object",
+        "Status": "object"
+      },
+      "total_null_cells": 4,
+      "null_counts_by_column": {
+        "Transaction Ref": 4
+      },
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Payment ID": "PAY-00001",
+          "Bill ID": "BIL-00001",
+          "Patient ID": "PAT-0124",
+          "Payment DateTime": "2025-10-02 09:06:00",
+          "Amount Paid": 2089.73,
+          "Payment Method": "Insurance",
+          "Transaction Ref": "TXN17402229",
+          "Status": "Completed"
+        },
+        {
+          "Payment ID": "PAY-00002",
+          "Bill ID": "BIL-00002",
+          "Patient ID": "PAT-0193",
+          "Payment DateTime": "2024-02-29 15:02:00",
+          "Amount Paid": 5303.51,
+          "Payment Method": "UPI",
+          "Transaction Ref": "TXN54941595",
+          "Status": "Completed"
+        },
+        {
+          "Payment ID": "PAY-00003",
+          "Bill ID": "BIL-00003",
+          "Patient ID": "PAT-0179",
+          "Payment DateTime": "2024-11-21 11:44:00",
+          "Amount Paid": 1783.3,
+          "Payment Method": "NetBanking",
+          "Transaction Ref": "TXN97011366",
+          "Status": "Completed"
+        }
+      ]
+    },
+    {
+      "dataset": "admissions_discharge",
+      "raw_rows": 89,
+      "raw_columns": 11,
+      "columns": [
+        "Admission ID",
+        "Visit ID",
+        "Patient ID",
+        "Department ID",
+        "Ward",
+        "Bed Number",
+        "Admission Type",
+        "Admission DateTime",
+        "Discharge DateTime",
+        "Discharge Summary",
+        "Status"
+      ],
+      "dtypes": {
+        "Admission ID": "object",
+        "Visit ID": "object",
+        "Patient ID": "object",
+        "Department ID": "object",
+        "Ward": "object",
+        "Bed Number": "object",
+        "Admission Type": "object",
+        "Admission DateTime": "object",
+        "Discharge DateTime": "object",
+        "Discharge Summary": "object",
+        "Status": "object"
+      },
+      "total_null_cells": 51,
+      "null_counts_by_column": {
+        "Discharge DateTime": 23,
+        "Discharge Summary": 28
+      },
+      "exact_duplicate_rows": 1,
+      "sample_records": [
+        {
+          "Admission ID": "ADM-00001",
+          "Visit ID": "VIS-00084",
+          "Patient ID": "PAT-0102",
+          "Department ID": "DEPT-001",
+          "Ward": "Ward-C",
+          "Bed Number": "B-419",
+          "Admission Type": "Emergency",
+          "Admission DateTime": "28/06/2024 19:13",
+          "Discharge DateTime": "2024-06-30 23:13:00",
+          "Discharge Summary": "Recovered and stable",
+          "Status": "Discharged"
+        },
+        {
+          "Admission ID": "ADM-00002",
+          "Visit ID": "VIS-00105",
+          "Patient ID": "PAT-0112",
+          "Department ID": "DEPT-006",
+          "Ward": "Ward-B",
+          "Bed Number": "B-398",
+          "Admission Type": "Elective",
+          "Admission DateTime": "2024-04-01 23:27:00",
+          "Discharge DateTime": "2024-04-11 09:27:00",
+          "Discharge Summary": "Recovered and stable",
+          "Status": "Discharged"
+        },
+        {
+          "Admission ID": "ADM-00003",
+          "Visit ID": "VIS-00209",
+          "Patient ID": "PAT-0184",
+          "Department ID": "DEPT-002",
+          "Ward": "Ward-A",
+          "Bed Number": "B-268",
+          "Admission Type": "Elective",
+          "Admission DateTime": "2025-08-29 17:30:00",
+          "Discharge DateTime": "2025/09/04 05:30:00",
+          "Discharge Summary": "Recovered and stable",
+          "Status": "Discharged"
+        }
+      ]
+    }
+  ],
+  "dataset_dq_metrics": {
+    "department_master": {
+      "raw_rows": 12,
+      "clean_rows": 10,
+      "corrected_rows": 2,
+      "quarantined_rows": 2,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_DEPARTMENT_ID": 1,
+        "INVALID_DEPARTMENT_ID_FORMAT": 1,
+        "INVALID_DATE_FORMAT:created_date": 1,
+        "INVALID_STATUS:CLOSED_FOREVER": 1,
+        "NEGATIVE_BED_CAPACITY": 1
+      }
+    },
+    "patient_master": {
+      "raw_rows": 205,
+      "clean_rows": 198,
+      "corrected_rows": 126,
+      "quarantined_rows": 7,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_PATIENT_ID": 3,
+        "INVALID_PATIENT_ID_FORMAT": 1,
+        "INVALID_DATE_FORMAT:date_of_birth": 1,
+        "INVALID_STATUS:INVALID_STATE": 1,
+        "MISSING_FIRST_NAME": 1,
+        "MISSING_PATIENT_ID": 1,
+        "INVALID_STATUS:UNKNOWN_STATUS": 1
+      }
+    },
+    "appointments": {
+      "raw_rows": 327,
+      "clean_rows": 320,
+      "corrected_rows": 105,
+      "quarantined_rows": 7,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_APPOINTMENT_ID": 3,
+        "INVALID_FK_PATIENT_ID:PAT-8888": 1,
+        "INVALID_FK_DEPARTMENT_ID:DEPT-999": 1,
+        "INVALID_APPOINTMENT_ID_FORMAT": 1,
+        "INVALID_TIMESTAMP_FORMAT:appointment_datetime": 2,
+        "INVALID_STATUS:MAYBE": 1
+      }
+    },
+    "visits": {
+      "raw_rows": 265,
+      "clean_rows": 260,
+      "corrected_rows": 67,
+      "quarantined_rows": 5,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_VISIT_ID": 2,
+        "INVALID_FK_APPOINTMENT_ID:APT-77777": 1,
+        "INVALID_CONSULTATION_MINUTES": 1,
+        "INVALID_FK_PATIENT_ID:PAT-7777": 1,
+        "INVALID_VISIT_ID_FORMAT": 1,
+        "INVALID_TIMESTAMP_FORMAT:visit_datetime": 1,
+        "INVALID_VISIT_TYPE:INVALID_TYPE": 1
+      }
+    },
+    "lab_orders": {
+      "raw_rows": 224,
+      "clean_rows": 220,
+      "corrected_rows": 97,
+      "quarantined_rows": 4,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_LAB_ORDER_ID": 1,
+        "INVALID_FK_VISIT_ID:VIS-88888": 1,
+        "RESULT_BEFORE_ORDER_DATETIME": 1,
+        "INVALID_LAB_ORDER_ID_FORMAT": 1,
+        "INVALID_STATUS:BAD_STATUS": 1
+      }
+    },
+    "prescriptions": {
+      "raw_rows": 233,
+      "clean_rows": 230,
+      "corrected_rows": 68,
+      "quarantined_rows": 3,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_PRESCRIPTION_ID": 1,
+        "INVALID_FK_VISIT_ID:VIS-77777": 1,
+        "NON_POSITIVE_QUANTITY_PRESCRIBED": 1
+      }
+    },
+    "pharmacy_dispensing": {
+      "raw_rows": 200,
+      "clean_rows": 197,
+      "corrected_rows": 61,
+      "quarantined_rows": 3,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_DISPENSE_ID": 1,
+        "INVALID_FK_PRESCRIPTION_ID:RX-88888": 1,
+        "NEGATIVE_QUANTITY_DISPENSED": 1,
+        "NEGATIVE_TOTAL_COST": 1
+      }
+    },
+    "bills": {
+      "raw_rows": 244,
+      "clean_rows": 240,
+      "corrected_rows": 81,
+      "quarantined_rows": 4,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_BILL_ID": 1,
+        "INVALID_FK_VISIT_ID:VIS-66666": 1,
+        "NEGATIVE_TOTAL_AMOUNT": 1,
+        "NEGATIVE_NET_AMOUNT": 1,
+        "INVALID_BILL_ID_FORMAT": 1,
+        "INVALID_DATE_FORMAT:bill_date": 1,
+        "INVALID_STATUS:VOIDED_ERROR": 1
+      }
+    },
+    "payments": {
+      "raw_rows": 182,
+      "clean_rows": 178,
+      "corrected_rows": 56,
+      "quarantined_rows": 4,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_PAYMENT_ID": 1,
+        "INVALID_FK_BILL_ID:BIL-88888": 1,
+        "NON_POSITIVE_PAYMENT_AMOUNT": 1,
+        "PAYMENT_BEFORE_BILL_DATE": 1
+      }
+    },
+    "admissions_discharge": {
+      "raw_rows": 89,
+      "clean_rows": 85,
+      "corrected_rows": 36,
+      "quarantined_rows": 4,
+      "rejection_reason_breakdown": {
+        "DUPLICATE_ADMISSION_ID": 1,
+        "INVALID_FK_PATIENT_ID:PAT-6666": 1,
+        "DISCHARGE_BEFORE_ADMISSION_DATETIME": 1,
+        "INVALID_ADMISSION_ID_FORMAT": 1,
+        "INVALID_STATUS:ESCAPED": 1
+      }
+    }
+  }
+}

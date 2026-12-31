@@ -1,0 +1,8 @@
+patient_id,first_name,last_name,date_of_birth,gender,phone_number,email,national_id,city,state,blood_group,insurance_provider,status,registered_date,rejection_reason,source_row_number
+PAT-0002,Nandini,Sharma,2003-03-23,Female,7511615594,nandini.sharma2@example.com,AAD100015838,Kolkata,West Bengal,O+,Self-Pay,Active,2024-11-27,DUPLICATE_PATIENT_ID,200
+PAT-0010,Aarav,Patel,2014-04-06,Other,9026064746,aarav.patel10@example.com,AAD100079190,Kolkata,West Bengal,B+,HDFC Ergo,Active,2025-09-21,DUPLICATE_PATIENT_ID,201
+PAT-0021,Varun,Mehta,1972-08-03,Male,8812236231,varun.mehta21@example.com,AAD100166299,Chennai,Tamil Nadu,AB+,CareHealth,Active,2024-04-25,DUPLICATE_PATIENT_ID,202
+BAD-PAT-X,Ghost,Patient,1990-04-12,Male,9876543210,ghost@example.com,AAD999999999,Delhi,Delhi,O+,Self-Pay,Active,2025-01-10,INVALID_PATIENT_ID_FORMAT,203
+PAT-9991,,MissingName,1985-13-45,Female,9123456789,bad.dob@example.com,AAD888888881,Pune,Maharashtra,A+,Self-Pay,INVALID_STATE,2025-02-14,INVALID_DATE_FORMAT:date_of_birth; INVALID_STATUS:INVALID_STATE; MISSING_FIRST_NAME,204
+,NoID,User,1992-08-20,Other,9000011111,noid@example.com,AAD777777771,Mumbai,Maharashtra,B+,CareHealth,Active,2025-03-01,MISSING_PATIENT_ID,205
+PAT-9992,Bad,Status,1988-05-19,Male,9012345678,badstatus@example.com,AAD666666661,Chennai,Tamil Nadu,AB-,HDFC Ergo,UNKNOWN_STATUS,2025-03-11,INVALID_STATUS:UNKNOWN_STATUS,206

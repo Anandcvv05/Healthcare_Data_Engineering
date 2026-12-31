@@ -1,0 +1,11 @@
+dataset,raw_rows,raw_columns,null_cells_raw,exact_duplicates_raw,clean_rows,corrected_rows,quarantined_rows,pass_rate_pct
+department_master,12,7,1,1,10,2,2,83.33
+patient_master,205,14,10,3,198,126,7,96.59
+appointments,327,8,0,3,320,105,7,97.86
+visits,265,11,14,2,260,67,5,98.11
+lab_orders,224,10,166,1,220,97,4,98.21
+prescriptions,233,11,0,1,230,68,3,98.71
+pharmacy_dispensing,200,10,0,1,197,61,3,98.5
+bills,244,13,0,1,240,81,4,98.36
+payments,182,8,4,1,178,56,4,97.8
+admissions_discharge,89,11,51,1,85,36,4,95.51

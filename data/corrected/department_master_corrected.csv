@@ -1,0 +1,3 @@
+department_id,department_name,building_block,head_of_department,bed_capacity,status,created_date,correction_notes
+DEPT-002,General Medicine,Block B,Dr. Sunita Rao,60,Active,2019-06-01,trimmed_whitespace:status; normalized_status_case
+DEPT-003,Orthopedics,Block C,Dr. Vikram Joshi,35,Active,2020-09-10,standardized_date:created_date

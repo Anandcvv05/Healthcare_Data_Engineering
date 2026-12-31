@@ -1,0 +1,11 @@
+department_id,department_name,building_block,head_of_department,bed_capacity,status,created_date
+DEPT-001,Cardiology,Block A,Dr. Rajesh Nair,45,Active,2020-01-15
+DEPT-002,General Medicine,Block B,Dr. Sunita Rao,60,Active,2019-06-01
+DEPT-003,Orthopedics,Block C,Dr. Vikram Joshi,35,Active,2020-09-10
+DEPT-004,Neurology,Block A,Dr. Anjali Menon,25,Active,2021-03-20
+DEPT-005,Pediatrics,Block D,Dr. Kavita Verma,40,Active,2019-11-05
+DEPT-006,Emergency,Block E,Dr. Sameer Kulkarni,30,Active,2018-04-01
+DEPT-007,Pathology & Labs,Block B,Dr. Meena Iyer,0,Active,2019-01-10
+DEPT-008,Pharmacy,Block F,Dr. Arjun Desai,0,Active,2019-02-14
+DEPT-009,Pulmonology,Block C,Dr. Neha Gupta,20,Active,2022-07-01
+DEPT-010,Gastroenterology,Block B,Dr. Rohan Kapoor,22,Active,2021-10-12

@@ -1,0 +1,5 @@
+lab_order_id,visit_id,patient_id,department_id,test_name,test_category,order_datetime,result_datetime,result_value,status,rejection_reason,source_row_number
+LAB-00004,VIS-00143,PAT-0159,DEPT-006,HbA1c,Biochemistry,2025-07-06 16:21:00,2025-07-07 02:21:00,Elevated,Completed,DUPLICATE_LAB_ORDER_ID,222
+LAB-99901,VIS-88888,PAT-0124,DEPT-007,CBC,Hematology,2025-05-05 11:00:00,2025-05-05 16:00:00,Normal,Completed,INVALID_FK_VISIT_ID:VIS-88888,223
+LAB-99902,VIS-00002,PAT-0193,DEPT-007,Lipid Panel,Biochemistry,2025-05-10 14:00:00,2025-05-09 10:00:00,Elevated,Completed,RESULT_BEFORE_ORDER_DATETIME,224
+BAD-LAB,VIS-00003,PAT-0179,DEPT-007,HbA1c,Biochemistry,2025-05-12 09:00:00,,,BAD_STATUS,INVALID_LAB_ORDER_ID_FORMAT; INVALID_STATUS:BAD_STATUS,225

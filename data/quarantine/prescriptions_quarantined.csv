@@ -1,0 +1,4 @@
+prescription_id,visit_id,patient_id,department_id,medication_name,dosage_form,dosage_instructions,quantity_prescribed,duration_days,prescribed_date,status,rejection_reason,source_row_number
+RX-00005,VIS-00021,PAT-0049,DEPT-006,Ibuprofen 400mg,Tablet,1 tablet daily,14,5,2024-01-20,Dispensed,DUPLICATE_PRESCRIPTION_ID,232
+RX-99901,VIS-77777,PAT-0124,DEPT-002,Metformin 500mg,Tablet,1 tablet daily,30,30,2025-05-03,Active,INVALID_FK_VISIT_ID:VIS-77777,233
+RX-99902,VIS-00002,PAT-0193,DEPT-002,Paracetamol 650mg,Tablet,1 tablet PRN,-10,5,2025-05-04,Active,NON_POSITIVE_QUANTITY_PRESCRIBED,234

@@ -1,0 +1,5 @@
+admission_id,visit_id,patient_id,department_id,ward,bed_number,admission_type,admission_datetime,discharge_datetime,discharge_summary,status,rejection_reason,source_row_number
+ADM-00001,VIS-00084,PAT-0102,DEPT-001,Ward-C,B-419,Emergency,2024-06-28 19:13:00,2024-06-30 23:13:00,Recovered and stable,Discharged,DUPLICATE_ADMISSION_ID,87
+ADM-99901,VIS-00084,PAT-6666,DEPT-001,Ward-ICU,B-101,Emergency,2025-05-10 10:00:00,2025-05-12 14:00:00,Stable,Discharged,INVALID_FK_PATIENT_ID:PAT-6666,88
+ADM-99902,VIS-00105,PAT-0112,DEPT-002,Ward-A,B-202,Elective,2025-05-15 10:00:00,2025-05-12 08:00:00,Error date,Discharged,DISCHARGE_BEFORE_ADMISSION_DATETIME,89
+BAD-ADM,VIS-00209,PAT-0184,DEPT-003,Ward-B,B-303,Elective,2025-05-18 09:00:00,,,ESCAPED,INVALID_ADMISSION_ID_FORMAT; INVALID_STATUS:ESCAPED,90
