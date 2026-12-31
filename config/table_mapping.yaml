@@ -1,0 +1,693 @@
+# Source-to-Target Dataset & Validation Mapping (Member 3 - Mission D)
+# Datasets are listed in foreign-key topological load order (parents before children).
+# NOTE: Staging tables (stg_*) hold Member 1's standardized clean columns plus ETL audit fields.
+#       warehouse_target notes Member 2's sql/02_create_tables.sql status for pending handover.
+
+datasets:
+  department_master:
+    load_order: 1
+    source_file: department_master.csv
+    staging_table: stg_department
+    primary_key: department_id
+    pk_pattern: '^DEPT-\d{3}$'
+    incremental_enabled: false
+    watermark_column: created_date
+    watermark_type: date
+    apply_patient_xref: false
+    required_columns:
+      - department_id
+      - department_name
+      - status
+    date_columns:
+      - created_date
+    datetime_columns: []
+    numeric_rules:
+      bed_capacity:
+        dtype: int
+        min: 0
+        allow_null: true
+    valid_statuses:
+      active: Active
+      inactive: Inactive
+    foreign_keys: {}
+    column_aliases:
+      "Department ID": department_id
+      "Dept Name": department_name
+      "Building Block": building_block
+      "Head of Dept": head_of_department
+      "Bed Capacity": bed_capacity
+      "Status ": status
+      "Status": status
+      "Created Date": created_date
+    columns:
+      - department_id
+      - department_name
+      - building_block
+      - head_of_department
+      - bed_capacity
+      - status
+      - created_date
+    warehouse_target:
+      table: department
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (department_id, department_name, department_type, active_flag); missing building_block, head_of_department, bed_capacity, created_date."
+
+  patient_master:
+    load_order: 2
+    source_file: patient_master.csv
+    staging_table: stg_patient
+    primary_key: patient_id
+    pk_pattern: '^PAT-\d{4}$'
+    incremental_enabled: false
+    watermark_column: registered_date
+    watermark_type: date
+    apply_patient_xref: true
+    required_columns:
+      - patient_id
+      - first_name
+      - last_name
+      - status
+    date_columns:
+      - date_of_birth
+      - registered_date
+    datetime_columns: []
+    numeric_rules: {}
+    valid_statuses:
+      active: Active
+      inactive: Inactive
+    valid_genders:
+      male: Male
+      m: Male
+      female: Female
+      f: Female
+      other: Other
+    foreign_keys: {}
+    column_aliases:
+      "Patient ID": patient_id
+      "First Name ": first_name
+      "First Name": first_name
+      "Last Name": last_name
+      "Date of Birth": date_of_birth
+      "Gender": gender
+      "Phone Number": phone_number
+      "Email Address": email
+      "National ID": national_id
+      "City": city
+      "State": state
+      "Blood Group": blood_group
+      "Insurance Provider": insurance_provider
+      "Status": status
+      "Registered Date": registered_date
+    columns:
+      - patient_id
+      - first_name
+      - last_name
+      - date_of_birth
+      - gender
+      - phone_number
+      - email
+      - national_id
+      - city
+      - state
+      - blood_group
+      - insurance_provider
+      - status
+      - registered_date
+      - canonical_patient_id
+    warehouse_target:
+      table: patient
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses tokenized columns (name_token, dob, gender_code, phone_token, city, registration_date, updated_at)."
+
+  appointments:
+    load_order: 3
+    source_file: appointments.csv
+    staging_table: stg_appointment
+    primary_key: appointment_id
+    pk_pattern: '^APT-\d{5}$'
+    incremental_enabled: true
+    watermark_column: appointment_datetime
+    watermark_type: datetime
+    change_detection_strategy: hybrid_watermark_and_hash
+    apply_patient_xref: true
+    required_columns:
+      - appointment_id
+      - patient_id
+      - department_id
+      - status
+    date_columns: []
+    datetime_columns:
+      - appointment_datetime
+    numeric_rules: {}
+    valid_statuses:
+      scheduled: Scheduled
+      completed: Completed
+      cancelled: Cancelled
+      no-show: No-Show
+    foreign_keys:
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Appointment ID": appointment_id
+      "Patient_ID": patient_id
+      "Patient ID": patient_id
+      "Department ID": department_id
+      "Doctor ID": doctor_id
+      "Appt DateTime": appointment_datetime
+      "Appointment Type": appointment_type
+      "Status": status
+      "Reason for Visit": reason_for_visit
+    columns:
+      - appointment_id
+      - patient_id
+      - department_id
+      - doctor_id
+      - appointment_datetime
+      - appointment_type
+      - status
+      - reason_for_visit
+      - canonical_patient_id
+    warehouse_target:
+      table: appointment
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses surrogate keys (patient_key, department_key, doctor_key); requires lookup and optional appointment_type/reason_for_visit."
+
+  visits:
+    load_order: 4
+    source_file: visits.csv
+    staging_table: stg_visit
+    primary_key: visit_id
+    pk_pattern: '^VIS-\d{5}$'
+    incremental_enabled: true
+    watermark_column: visit_datetime
+    watermark_type: datetime
+    change_detection_strategy: hybrid_watermark_and_hash
+    apply_patient_xref: true
+    required_columns:
+      - visit_id
+      - appointment_id
+      - patient_id
+      - department_id
+      - visit_type
+    date_columns: []
+    datetime_columns:
+      - visit_datetime
+    numeric_rules:
+      consultation_minutes:
+        dtype: int
+        min: 1
+        exclusive_min: false
+        allow_null: true
+    valid_visit_types:
+      outpatient: Outpatient
+      emergency: Emergency
+      follow-up: Follow-Up
+      teleconsult: Teleconsult
+    foreign_keys:
+      appointment_id:
+        ref_dataset: appointments
+        ref_column: appointment_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Visit ID": visit_id
+      "Appointment ID": appointment_id
+      "Patient ID": patient_id
+      "Dept ID": department_id
+      "Department ID": department_id
+      "Doctor ID": doctor_id
+      "Visit DateTime": visit_datetime
+      "Visit Type": visit_type
+      "Diagnosis": diagnosis
+      "ICD10 Code": icd10_code
+      "Consultation Minutes": consultation_minutes
+      "Chief Complaint": chief_complaint
+    columns:
+      - visit_id
+      - appointment_id
+      - patient_id
+      - department_id
+      - doctor_id
+      - visit_datetime
+      - visit_type
+      - diagnosis
+      - icd10_code
+      - consultation_minutes
+      - chief_complaint
+      - canonical_patient_id
+    warehouse_target:
+      table: visit
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (checkin_time, consultation_start, consultation_end, visit_status) instead of (visit_datetime, visit_type, diagnosis, icd10_code, consultation_minutes, chief_complaint)."
+
+  lab_orders:
+    load_order: 5
+    source_file: lab_orders.csv
+    staging_table: stg_lab_order
+    primary_key: lab_order_id
+    pk_pattern: '^LAB-\d{5}$'
+    incremental_enabled: false
+    watermark_column: order_datetime
+    watermark_type: datetime
+    apply_patient_xref: true
+    required_columns:
+      - lab_order_id
+      - visit_id
+      - patient_id
+      - department_id
+      - status
+    date_columns: []
+    datetime_columns:
+      - order_datetime
+      - result_datetime
+    temporal_checks:
+      - start: order_datetime
+        end: result_datetime
+        reason: RESULT_BEFORE_ORDER_DATETIME
+    numeric_rules: {}
+    valid_statuses:
+      ordered: Ordered
+      in-progress: In-Progress
+      completed: Completed
+      cancelled: Cancelled
+    foreign_keys:
+      visit_id:
+        ref_dataset: visits
+        ref_column: visit_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Lab Order ID": lab_order_id
+      "Visit ID": visit_id
+      "Patient ID": patient_id
+      "Ordering Dept ID": department_id
+      "Department ID": department_id
+      "Test Name": test_name
+      "Test Category": test_category
+      "Order DateTime": order_datetime
+      "Result DateTime": result_datetime
+      "Result Value": result_value
+      "Status": status
+    columns:
+      - lab_order_id
+      - visit_id
+      - patient_id
+      - department_id
+      - test_name
+      - test_category
+      - order_datetime
+      - result_datetime
+      - result_value
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: lab_order
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (test_code, ordered_at, sample_collected_at, result_ready_at, lab_status)."
+
+  prescriptions:
+    load_order: 6
+    source_file: prescriptions.csv
+    staging_table: stg_prescription
+    primary_key: prescription_id
+    pk_pattern: '^RX-\d{5}$'
+    incremental_enabled: false
+    watermark_column: prescribed_date
+    watermark_type: date
+    apply_patient_xref: true
+    required_columns:
+      - prescription_id
+      - visit_id
+      - patient_id
+      - department_id
+      - status
+    date_columns:
+      - prescribed_date
+    datetime_columns: []
+    numeric_rules:
+      quantity_prescribed:
+        dtype: int
+        min: 1
+        allow_null: true
+      duration_days:
+        dtype: int
+        min: 1
+        allow_null: true
+    valid_statuses:
+      active: Active
+      dispensed: Dispensed
+      cancelled: Cancelled
+      expired: Expired
+    foreign_keys:
+      visit_id:
+        ref_dataset: visits
+        ref_column: visit_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Prescription ID": prescription_id
+      "Visit ID": visit_id
+      "Patient ID": patient_id
+      "Department ID": department_id
+      "Medication Name": medication_name
+      "Dosage Form": dosage_form
+      "Dosage Instructions": dosage_instructions
+      "Quantity Prescribed": quantity_prescribed
+      "Duration Days": duration_days
+      "Prescribed Date": prescribed_date
+      "Status": status
+    columns:
+      - prescription_id
+      - visit_id
+      - patient_id
+      - department_id
+      - medication_name
+      - dosage_form
+      - dosage_instructions
+      - quantity_prescribed
+      - duration_days
+      - prescribed_date
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: prescription
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (medicine_code, prescribed_quantity, prescribed_at, prescription_status)."
+
+  pharmacy_dispensing:
+    load_order: 7
+    source_file: pharmacy_dispensing.csv
+    staging_table: stg_pharmacy_dispensing
+    primary_key: dispense_id
+    pk_pattern: '^DSP-\d{5}$'
+    incremental_enabled: false
+    watermark_column: dispensed_datetime
+    watermark_type: datetime
+    apply_patient_xref: true
+    required_columns:
+      - dispense_id
+      - prescription_id
+      - patient_id
+      - status
+    date_columns: []
+    datetime_columns:
+      - dispensed_datetime
+    numeric_rules:
+      quantity_dispensed:
+        dtype: int
+        min: 0
+        allow_null: true
+      unit_price:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      total_cost:
+        dtype: float
+        min: 0.0
+        allow_null: true
+    valid_statuses:
+      dispensed: Dispensed
+      partial: Partial
+      cancelled: Cancelled
+    foreign_keys:
+      prescription_id:
+        ref_dataset: prescriptions
+        ref_column: prescription_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+    column_aliases:
+      "Dispense ID": dispense_id
+      "Prescription ID": prescription_id
+      "Patient ID": patient_id
+      "Medication Name": medication_name
+      "Dispensed DateTime": dispensed_datetime
+      "Quantity Dispensed": quantity_dispensed
+      "Unit Price": unit_price
+      "Total Cost": total_cost
+      "Pharmacist ID": pharmacist_id
+      "Status": status
+    columns:
+      - dispense_id
+      - prescription_id
+      - patient_id
+      - medication_name
+      - dispensed_datetime
+      - quantity_dispensed
+      - unit_price
+      - total_cost
+      - pharmacist_id
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: pharmacy_dispensing
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (medicine_code, dispensed_quantity, dispensed_at, dispense_status)."
+
+  bills:
+    load_order: 8
+    source_file: bills.csv
+    staging_table: stg_bill
+    primary_key: bill_id
+    pk_pattern: '^BIL-\d{5}$'
+    incremental_enabled: false
+    watermark_column: bill_date
+    watermark_type: date
+    apply_patient_xref: true
+    required_columns:
+      - bill_id
+      - visit_id
+      - patient_id
+      - department_id
+      - status
+    date_columns:
+      - bill_date
+    datetime_columns: []
+    numeric_rules:
+      consultation_fee:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      lab_fee:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      pharmacy_fee:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      room_fee:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      total_amount:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      discount_amount:
+        dtype: float
+        min: 0.0
+        allow_null: true
+      net_amount:
+        dtype: float
+        min: 0.0
+        allow_null: true
+    valid_statuses:
+      pending: Pending
+      paid: Paid
+      partially paid: Partially Paid
+      cancelled: Cancelled
+    foreign_keys:
+      visit_id:
+        ref_dataset: visits
+        ref_column: visit_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Bill ID": bill_id
+      "Visit ID": visit_id
+      "Patient ID": patient_id
+      "Department ID": department_id
+      "Bill Date": bill_date
+      "Consultation Fee": consultation_fee
+      "Lab Fee": lab_fee
+      "Pharmacy Fee": pharmacy_fee
+      "Room Fee": room_fee
+      "Total Amount": total_amount
+      "Discount Amount": discount_amount
+      "Net Amount": net_amount
+      "Status": status
+    columns:
+      - bill_id
+      - visit_id
+      - patient_id
+      - department_id
+      - bill_date
+      - consultation_fee
+      - lab_fee
+      - pharmacy_fee
+      - room_fee
+      - total_amount
+      - discount_amount
+      - net_amount
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: bill
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (consultation_charge, lab_charge, pharmacy_charge, discount, net_amount, bill_status)."
+
+  payments:
+    load_order: 9
+    source_file: payments.csv
+    staging_table: stg_payment
+    primary_key: payment_id
+    pk_pattern: '^PAY-\d{5}$'
+    incremental_enabled: false
+    watermark_column: payment_datetime
+    watermark_type: datetime
+    apply_patient_xref: true
+    required_columns:
+      - payment_id
+      - bill_id
+      - patient_id
+      - status
+    date_columns: []
+    datetime_columns:
+      - payment_datetime
+    cross_table_temporal_check:
+      local_column: payment_datetime
+      ref_dataset: bills
+      ref_key: bill_id
+      ref_column: bill_date
+      reason: PAYMENT_BEFORE_BILL_DATE
+    numeric_rules:
+      amount_paid:
+        dtype: float
+        min: 0.01
+        allow_null: true
+    valid_statuses:
+      completed: Completed
+      pending: Pending
+      failed: Failed
+      refunded: Refunded
+    foreign_keys:
+      bill_id:
+        ref_dataset: bills
+        ref_column: bill_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+    column_aliases:
+      "Payment ID": payment_id
+      "Bill ID": bill_id
+      "Patient ID": patient_id
+      "Payment DateTime": payment_datetime
+      "Amount Paid": amount_paid
+      "Payment Method": payment_method
+      "Transaction Ref": transaction_ref
+      "Status": status
+    columns:
+      - payment_id
+      - bill_id
+      - patient_id
+      - payment_datetime
+      - amount_paid
+      - payment_method
+      - transaction_ref
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: payment
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (amount, payment_mode, payment_status, transaction_reference)."
+
+  admissions_discharge:
+    load_order: 10
+    source_file: admissions_discharge.csv
+    staging_table: stg_admission
+    primary_key: admission_id
+    pk_pattern: '^ADM-\d{5}$'
+    incremental_enabled: false
+    watermark_column: admission_datetime
+    watermark_type: datetime
+    apply_patient_xref: true
+    required_columns:
+      - admission_id
+      - visit_id
+      - patient_id
+      - department_id
+      - status
+    date_columns: []
+    datetime_columns:
+      - admission_datetime
+      - discharge_datetime
+    temporal_checks:
+      - start: admission_datetime
+        end: discharge_datetime
+        reason: DISCHARGE_BEFORE_ADMISSION_DATETIME
+    numeric_rules: {}
+    valid_statuses:
+      admitted: Admitted
+      discharged: Discharged
+      transferred: Transferred
+      cancelled: Cancelled
+    foreign_keys:
+      visit_id:
+        ref_dataset: visits
+        ref_column: visit_id
+      patient_id:
+        ref_dataset: patient_master
+        ref_column: patient_id
+      department_id:
+        ref_dataset: department_master
+        ref_column: department_id
+    column_aliases:
+      "Admission ID": admission_id
+      "Visit ID": visit_id
+      "Patient ID": patient_id
+      "Department ID": department_id
+      "Ward": ward
+      "Bed Number": bed_number
+      "Admission Type": admission_type
+      "Admission DateTime": admission_datetime
+      "Discharge DateTime": discharge_datetime
+      "Discharge Summary": discharge_summary
+      "Status": status
+    columns:
+      - admission_id
+      - visit_id
+      - patient_id
+      - department_id
+      - ward
+      - bed_number
+      - admission_type
+      - admission_datetime
+      - discharge_datetime
+      - discharge_summary
+      - status
+      - canonical_patient_id
+    warehouse_target:
+      table: admission
+      status: schema_alignment_pending_member2
+      notes: "sql/02_create_tables.sql uses (ward_id, admitted_at, discharged_at, discharge_status)."
