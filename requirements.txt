@@ -5,3 +5,5 @@ python-dotenv
 SQLAlchemy>=2.0.0
 PyYAML>=6.0.0
 pytest>=8.0.0
+plotly>=5.18.0
+streamlit>=1.32.0

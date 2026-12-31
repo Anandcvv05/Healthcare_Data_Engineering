@@ -1,0 +1,11 @@
+department_id,department_name,building_block,head_of_department,bed_capacity,status,total_appointments,completed_appointments,cancelled_appointments,no_show_appointments,scheduled_appointments,total_visits,unique_patients,visits_from_completed_appts,avg_wait_minutes,avg_consultation_minutes,total_lab_orders,completed_lab_orders,pending_lab_orders,avg_lab_tat_hours,total_prescriptions,total_bills,total_billed_net,collected_amount,total_admissions,total_discharges,active_inpatients,avg_los_days,appointment_completion_pct,no_show_rate_pct,collection_rate_pct
+DEPT-003,Orthopedics,Block C,Dr. Vikram Joshi,35,Active,51,33,7,1,10,43,39,28,19.4,48.77,40,28,10,22.39,41,37,163930.93,103459.29,9,7,2,5.98,64.71,1.96,63.11
+DEPT-002,General Medicine,Block B,Dr. Sunita Rao,60,Active,44,23,8,0,13,37,35,19,25.24,49.78,29,20,7,26.75,21,35,136715.35,69828.03,13,9,4,4.92,52.27,0.0,51.08
+DEPT-010,Gastroenterology,Block B,Dr. Rohan Kapoor,22,Active,41,19,4,5,13,34,32,17,25.85,57.68,26,16,7,20.25,39,29,87829.77,57256.68,11,10,1,4.46,46.34,12.2,65.19
+DEPT-006,Emergency,Block E,Dr. Sameer Kulkarni,30,Active,40,27,2,4,7,33,31,22,20.55,46.85,31,22,8,22.18,37,33,114839.43,53348.19,14,10,3,6.82,67.5,10.0,46.45
+DEPT-009,Pulmonology,Block C,Dr. Neha Gupta,20,Active,44,25,6,4,9,32,29,20,16.84,53.78,25,15,7,25.4,23,29,118649.29,61503.72,9,5,2,2.04,56.82,9.09,51.84
+DEPT-004,Neurology,Block A,Dr. Anjali Menon,25,Active,37,23,4,4,6,30,25,19,22.83,54.03,30,17,8,29.06,28,30,103350.2,55455.25,13,10,3,5.98,62.16,10.81,53.66
+DEPT-005,Pediatrics,Block D,Dr. Kavita Verma,40,Active,31,22,2,3,4,27,26,19,21.26,49.33,16,9,4,27.89,23,26,104540.06,59915.5,11,8,2,7.14,70.97,9.68,57.31
+DEPT-001,Cardiology,Block A,Dr. Rajesh Nair,45,Active,32,17,3,5,7,24,23,13,23.46,53.71,23,11,9,23.45,18,21,93178.68,31782.06,5,4,1,4.5,53.12,15.62,34.11
+DEPT-008,Pharmacy,Block F,Dr. Arjun Desai,0,Active,0,0,0,0,0,0,0,0,,,0,0,0,,0,0,0.0,0.0,0,0,0,,,,
+DEPT-007,Pathology & Labs,Block B,Dr. Meena Iyer,0,Active,0,0,0,0,0,0,0,0,,,0,0,0,,0,0,0.0,0.0,0,0,0,,,,
