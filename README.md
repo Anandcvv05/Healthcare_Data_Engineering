@@ -56,11 +56,13 @@ python src/ingestion_dq_pipeline.py
 ```
 
 ### Handover Deliverables (Member 1 → Downstream Team)
-- Raw datasets: `data/raw/`
+See the full handover guide in [HANDOVER.md](HANDOVER.md) for checklist verification, architecture lineage, DQ metrics, identity-resolution rules, and downstream usage notes.
+
+- Raw datasets: `data/raw/` (10 CSVs, 1,981 rows)
 - Ingestion & DQ pipeline code: `src/`
-- Clean datasets: `data/clean/`
-- Corrected audit trail datasets: `data/corrected/`
-- Quarantined datasets (with `rejection_reason`): `data/quarantine/`
-- Canonical patient identity mapping: `data/mapping/patient_identity_xref.csv`
+- Clean datasets: `data/clean/` (10 CSVs, 1,938 rows — 97.83% pass rate)
+- Corrected audit trail datasets: `data/corrected/` (699 rows)
+- Quarantined datasets (with `rejection_reason`): `data/quarantine/` (43 rows)
+- Canonical patient identity mapping: `data/mapping/patient_identity_xref.csv` (198 → 180 canonical IDs)
 - Source-to-target mapping: `docs/source_to_target_mapping.csv` & `docs/source_to_target_mapping.md`
-- Data-quality profiling report: `reports/data_quality_profiling_report.md` & `reports/data_quality_profiling_report.json`
+- Data-quality profiling report: `reports/data_quality_profiling_report.md`, `reports/data_quality_profiling_report.json` & `reports/dataset_inspection_summary.csv`
